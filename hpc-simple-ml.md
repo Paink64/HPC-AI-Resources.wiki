@@ -1,14 +1,6 @@
 # 🤖 AI for Everyone: Building Your First Machine Learning Model 📊
 
-## 📌 **Abstract**
-
-Machine Learning (ML) isn’t just for computer scientists—it’s a powerful tool that anyone can use to find patterns in data, make predictions, and automate tasks. This session is designed for beginners and will walk participants through the process of building their first ML model using simple, real-world examples.
-
-Participants will learn the basics of ML, including how computers "learn" from data, the difference between supervised and unsupervised learning, and how to test how well a model is working. Using hands-on examples, we will explore how ML can predict house prices based on past sales or classify student performance based on grades and study habits. By breaking things down into easy-to-follow steps, this session will make ML understandable and useful for everyone, even without a technical background.
-
-Machine learning is already shaping the future, from improving healthcare and self-driving cars to helping businesses make better decisions. Learning these skills can open up new opportunities for research, careers, and creative projects.
-
-By the end of the session, participants will have built and tested their first ML model and will have the confidence to explore AI further. Whether you’re a student curious about technology or someone interested in how AI works, this session will show you how machine learning can be a powerful tool in any field.
+Machine Learning (ML) is a powerful tool that helps computers recognize patterns, make predictions, and automate tasks. This session is designed for beginners, guiding them through the process of building their first ML model using simple, real-world examples. By the end, participants will understand how ML works and gain hands-on experience.
 
 ---
 
@@ -116,7 +108,6 @@ Try running the model again and see how well it predicts student scores!
 
 ## 🛠️ **Troubleshooting Tips** 🔧
 
-- **Getting errors?** Check if Scikit-learn is installed using `pip install scikit-learn`.
 - **Predictions are inaccurate?** Try **adding more data** or adjusting model parameters.
 
 ---
@@ -134,7 +125,7 @@ Try running the model again and see how well it predicts student scores!
 - Experiment with different datasets.
 - Try **classification models** to predict categories.
 - Explore **deep learning** for advanced AI models!
-
+- Head over to the next section: [🧠 Deep Neural Network (DNN)](https://github.com/Paink64/HPC-AI-Resources/wiki/hpc-dnn)
 ---
 
 ## ❓ **Questions?** 🤔
