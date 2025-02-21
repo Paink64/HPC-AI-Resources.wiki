@@ -114,9 +114,9 @@ Try running the model again and see how well it predicts student scores!
 
 ## 📚 **Additional Resources** 🎓
 
-- [[Scikit-learn Documentation](https://scikit-learn.org/stable/user_guide.html)](https://scikit-learn.org/stable/user_guide.html)
-- [[Google Colab for ML](https://colab.research.google.com/)](https://colab.research.google.com/)
-- [[Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)](https://developers.google.com/machine-learning/crash-course)
+- [Scikit-learn Documentation](https://scikit-learn.org/stable/user_guide.html)
+- [Google Colab for ML](https://colab.research.google.com/)
+- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
 
 ---
 
