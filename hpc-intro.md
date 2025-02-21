@@ -70,3 +70,33 @@ Try running this simple AI-powered **“Hello, World!”** code in Jupyter Noteb
 
 ```python
 print("Hello, AI World!")
+```
+
+- Change it to print **your name** instead of "AI World."
+
+---
+
+## 🛠️ **Troubleshooting Tips** 🔧
+
+- **Jupyter Not Opening?** Restart your computer and try again.
+- **Confused about AI?** Think of it as a really smart assistant!
+
+---
+
+## 📚 **Additional Resources** 🎓
+
+- [HPC Basics](https://www.hpcwire.com/)
+- [AI Explained Simply](https://www.ibm.com/cloud/learn/machine-learning)
+- [Jupyter Notebook Guide](https://jupyter.org/try)
+
+---
+
+## ⭐ **Next Steps** 🚀
+
+Want to learn more? Check out **how AI and HPC are shaping the future of technology!**
+
+---
+
+## ❓ **Questions?** 🤔
+
+If you have any questions, feel free to ask. Let’s explore the future together! 🌟
