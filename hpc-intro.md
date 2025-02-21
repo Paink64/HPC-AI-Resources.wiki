@@ -66,15 +66,7 @@ Welcome to an exciting journey into **High-Performance Computing (HPC)**, **Arti
 
 ## 💡 **Quick Challenge** 🏆
 
-Try running this simple AI-powered **“Hello, World!”** code in Jupyter Notebook:
 
-```python
-print("Hello, AI World!")
-```
-
-- Change it to print **your name** instead of "AI World."
-
----
 
 ## 🛠️ **Troubleshooting Tips** 🔧
 
@@ -93,7 +85,8 @@ print("Hello, AI World!")
 
 ## ⭐ **Next Steps** 🚀
 
-Want to learn more? Check out **how AI and HPC are shaping the future of technology!**
+Want to learn more? Head over to the next section:
+[🔑 Accessing the Pre-Built HPC Environment](https://github.com/Paink64/HPC-AI-Resources/wiki/hpc-hpc-access)
 
 ---
 
