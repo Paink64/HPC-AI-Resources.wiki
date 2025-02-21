@@ -83,7 +83,7 @@ print("Hello, AI World!")
 
 ## 📚 **Additional Resources** 📖
 - [HPC Basics](https://www.hpcwire.com/)
-- [AI Explained Simply]
+- [AI Explained Simply](https://www.ibm.com/think/topics/machine-learning/)
 - [Jupyter Notebook Guide](https://jupyter.org/try)
 
 ---
