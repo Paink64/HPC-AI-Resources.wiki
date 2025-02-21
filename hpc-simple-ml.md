@@ -24,8 +24,8 @@ Machine Learning (ML) is a powerful tool that helps computers recognize patterns
 
 ## 🛠️ **What You’ll Need**
 
-- A computer with **Python installed** 🖥️
-- **Jupyter Notebook** or Google Colab 💻
+- A Docker image with **Python installed** 🖥️
+- **Jupyter Notebook** 💻
 - Basic understanding of numbers and logic 🧠
 - Curiosity to explore AI! 🌍
 
