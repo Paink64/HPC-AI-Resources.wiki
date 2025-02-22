@@ -39,12 +39,17 @@ Welcome to the next workshop in your AI journey! 🚀 In this workshop, you'll l
    - First, we’ll load the Iris dataset and check the data:
      1. **Import Libraries**:
         - In a new cell, type:
+          🟥Added comments for each import
           ```python
           # Import the required libraries
           import pandas as pd
+          # Import load_iris to load the Iris dataset
           from sklearn.datasets import load_iris
+          # Import train_test_split to split data into different groups
           from sklearn.model_selection import train_test_split
+          # Import LogisticRegression to make predictions based on patterns
           from sklearn.linear_model import LogisticRegression
+          # Import accuracy_score to test accuracy of predictions
           from sklearn.metrics import accuracy_score
 
           print("Libraries imported successfully! 🎉")
@@ -58,8 +63,8 @@ Welcome to the next workshop in your AI journey! 🚀 In this workshop, you'll l
           ```python
           # Load the Iris dataset
           iris = load_iris()
-
-          # Turn the dataset into a DataFrame
+          🟥 Changed "Turn the dataset into a DataFrame" to "Turn the dataset into a Table" because students may not know what a DataFrame is.
+          # Turn the dataset into a Table
           data = pd.DataFrame(iris.data, columns=iris.feature_names)
           
           # Add the target (species) column to the dataset
