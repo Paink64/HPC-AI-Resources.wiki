@@ -163,6 +163,9 @@ plt.show()
 ▶ **Click Run** (▶) and check the graph! 🎨📊  
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
+🎯 **Quick Challenge** 🏆
+* Return to the first code cell and modify the data set
+* **Run all the cells again** (▶) and see how everything changed! 
 ---
 
 # 🎯 **7. Wrap-Up & Next Steps**
