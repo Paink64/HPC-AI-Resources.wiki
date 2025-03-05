@@ -89,11 +89,12 @@ data
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
 ```python
 from sklearn.linear_model import LinearRegression  # Import ML model
 
-X = data[['Age']].values  # Feature (Input: Age) converted to NumPy array
-y = data['Score'].values  # Target (Output: Score) converted to NumPy array
+X = data[['Age']].values  # Feature (Input: Age) converted to array
+y = data['Score'].values  # Target (Output: Score) converted to array
 
 model = LinearRegression()  # Create the model
 model.fit(X, y)  # Train the model
@@ -111,6 +112,7 @@ model.fit(X, y)  # Train the model
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
 ```python
 predicted_score = model.predict([[25]])  # Predict score for age 25
 print("Predicted Score for Age 25:", predicted_score[0])
@@ -128,6 +130,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
 ```python
 import matplotlib.pyplot as plt  # Import plotting library
 import numpy as np  # Import numpy for calculations
