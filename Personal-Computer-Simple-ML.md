@@ -117,7 +117,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 
 ▶ **Click Run** (▶) to see the prediction!  
 
-📌 **Expected Output:** The model will predict a test score for a 25-year-old student based on past data.  
+📌 **Expected Output:** Based on past data, the model will predict a test score for a 25-year-old student.
 
 ---
 
@@ -131,21 +131,36 @@ print("Predicted Score for Age 25:", predicted_score[0])
 import matplotlib.pyplot as plt  # Import plotting library
 import numpy as np  # Import numpy for calculations
 
-# Generate age values for prediction line
-age_range = np.linspace(18, 30, 100).reshape(-1, 1)
-predicted_scores = model.predict(age_range)  
+# Generate a smooth range of age values from 18 to 30 (100 points in between)
+age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Reshape to match model input format
 
-# Create scatter plot
+# Predict scores for these age values using the trained model
+predicted_scores = model.predict(age_range)   
+
+# Create a scatter plot of the actual data (blue dots)
 plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
+
+# Draw the prediction line (red) showing how the model predicts scores
 plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
+
+# Label the x-axis as "Age"
 plt.xlabel('Age')
+
+# Label the y-axis as "Score"
 plt.ylabel('Score')
+
+# Set a title for the graph
 plt.title('ML Model: Predicting Scores Based on Age')
+
+# Add a legend to explain the blue dots and red line
 plt.legend()
+
+# Display the graph
 plt.show()
 ```
 
 ▶ **Click Run** (▶) and check the graph! 🎨📊  
+📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
 ---
 
