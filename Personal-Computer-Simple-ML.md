@@ -167,8 +167,10 @@ plt.show()
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
 🎯 **Quick Challenge** 🏆
-* Return to the first code cell and modify the data set
-* **Run all the cells again** (▶) and see how everything changed! 
+Go back to the first code cell and make changes to the dataset.
+Rerun all the cells (▶) and observe how the results evolve!
+* Go back to the first code cell and make changes to the dataset.
+* **Rerun all the cells** (▶) and observe how the results evolve!
 ---
 
 # 🎯 **7. Wrap-Up & Next Steps**
