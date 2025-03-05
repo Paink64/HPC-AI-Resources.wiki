@@ -65,6 +65,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
+[ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
 ```python
 import pandas as pd  # Import Pandas for data handling
 
