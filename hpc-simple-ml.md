@@ -57,10 +57,10 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 # 🔍 **3. Hands-on: Building a Simple ML Model on CSUSB HPC**  
 
-### 🚀 **Step 1: Access the CSUSB HPC System**  
-1️⃣ Open your browser and go to **[[CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/)](https://csusb-hpc.nrp-nautilus.io/)**.  
-2️⃣ Log in using your institutional credentials.  
-3️⃣ Launch a Jupyter Notebook instance on the HPC cluster.  
+### 🚀 **Step 1: Access the HPC System**  
+1️⃣ Open your browser and go to **[HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
+2️⃣ Log in.  
+3️⃣ Launch a Jupyter Notebook instance. 
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
 1️⃣ Open a new Jupyter Notebook.  
@@ -132,15 +132,31 @@ print("Predicted Score for Age 25:", predicted_score[0])
 import matplotlib.pyplot as plt  # Import plotting library
 import numpy as np  # Import numpy for calculations
 
-age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Generate age values
-predicted_scores = model.predict(age_range)  
+# Generate a smooth range of age values from 18 to 30 (100 points in between)
+age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Reshape to match model input format
 
+# Predict scores for these age values using the trained model
+predicted_scores = model.predict(age_range)   
+
+# Create a scatter plot of the actual data (blue dots)
 plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
+
+# Draw the prediction line (red) showing how the model predicts scores
 plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
+
+# Label the x-axis as "Age"
 plt.xlabel('Age')
+
+# Label the y-axis as "Score"
 plt.ylabel('Score')
+
+# Set a title for the graph
 plt.title('ML Model: Predicting Scores Based on Age')
+
+# Add a legend to explain the blue dots and red line
 plt.legend()
+
+# Display the graph
 plt.show()
 ```
 
@@ -148,6 +164,10 @@ plt.show()
 
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.  
 
+
+🎯 **Quick Challenge**
+* Go back to the first code cell and make changes to the dataset.
+* **Rerun all the cells** (▶) and observe how the results evolve!
 ---
 
 # 🎯 **7. Wrap-Up & Next Steps**
@@ -159,11 +179,11 @@ plt.show()
 ✅ We trained a simple ML model to predict test scores based on age 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** Exploring **More Advanced AI Models on HPC!** 🤖  
+🚀 **Next Workshop:**  🧠 Deep Neural Network (DNN)** 🤖  
 
-🔗 Additional AI & HPC Resources 📚  
-- [[CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/)](https://csusb-hpc.nrp-nautilus.io/)  
-- [[Python for Beginners](https://www.python.org/doc/)](https://www.python.org/doc/)  
-- [[HPC & AI Guide](https://hpc-ai.org/)](https://hpc-ai.org/)  
+# 🔗 Additional AI & HPC Resources 📚  
+- [CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/)  
+- [Python for Beginners](https://www.python.org/doc/)  
+- [HPC & AI Guide](https://hpc-ai.org/)  
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
