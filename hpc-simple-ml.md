@@ -101,8 +101,8 @@ y = df['House Value'].values  # House prices we want to predict
 ```  
 ▶ **Run the cell** and check the dataset!  
 
-
-📌 Expected Output: A table displaying the first 5 data entries from the data set. 
+📌 Expected Output: A table displaying the first 5 data entries from the data set.
+ 
 ---
 
 # 🤖 **5. Training a Simple ML Model on HPC**  
@@ -172,6 +172,8 @@ with torch.no_grad():
 
 ```  
 ▶ **Run the cell** to train the ML model!  
+
+📌 Expected Output: How far off the predictions are after training with the data every 100 times.
 
 ---
 
