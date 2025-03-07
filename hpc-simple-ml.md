@@ -3,7 +3,7 @@
 ---
 
 # 🎯 **Goal**  
-🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python on an **HPC system**. No prior experience is needed—just curiosity and excitement! 🤖📊  
+🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python on an **HPC (High-Performance Computing) system**. No prior experience is needed—just curiosity and excitement! 🤖📊  
 
 ---
 
@@ -12,7 +12,8 @@
 ✅ How to prepare and clean data for ML 📂  
 ✅ How to import data for ML 📥  
 ✅ What **Linear Regression** is and how it works 📈  
-✅ How to train a **simple ML model** 🤖  
+✅ How to train a **simple ML model** using HPC 🤖  
+✅ Why HPC makes ML training **faster and better** ⚡  
 ✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
 ✅ Hands-on coding with **CSUSB HPC system** 🚀  
@@ -32,41 +33,45 @@ A **Machine Learning (ML) model** is a program that **learns from data** to make
 
 ---
 
-# 📈 **2. What is Linear Regression?**  
+# ⚡ **2. Why Use HPC for Machine Learning?**  
+High-Performance Computing (HPC) is like a **supercomputer** that can do many calculations **very fast**. ML models need a lot of calculations, and normal computers can take a long time to process them. With HPC, we can:  
+✅ Train ML models **faster** ⏩  
+✅ Work with **bigger datasets** 📊  
+✅ Run **complex AI programs** 🤖  
+
+Think of HPC like a **team of super-fast chefs** cooking a huge meal together instead of **one person** doing all the work. 🚀  
+
+---
+
+# 📈 **3. What is Linear Regression?**  
 Linear Regression helps us **find patterns** in data and **make predictions** by drawing a straight line through the data points. 📊  
 
-🔍 **Example:** Imagine tracking students’ ages and their test scores:  
-- A **20-year-old** scores **75 points**  
-- A **22-year-old** scores **78 points**  
-- A **24-year-old** scores **80 points**  
+🔍 **Example:** Imagine tracking house features and their prices:  
+- A house with **3 rooms** costs **$200,000**  
+- A house with **4 rooms** costs **$250,000**  
+- A house with **5 rooms** costs **$300,000**  
 
-📌 **Pattern:** As **age increases, scores increase**.  
-📌 **Linear Regression** finds the best rule (line) to predict new scores.  
-
-### 🎨 **Visual Example:**  
-- 🔵 **Dots** = Real student scores from past data  
-- 📍📍📍 **Red Line** = The best prediction rule  
-
-📌 **Super Simple Math (No Formulas!):**  
-- If each extra year **adds** about **2 points** to the score…  
-- Then a **25-year-old** might score **82 points** (based on the pattern).  
+📌 **Pattern:** More rooms generally mean higher prices.  
+📌 **Linear Regression** finds the best rule (line) to predict new prices.  
 
 💡 **That’s Linear Regression!** 🎉  
 
 ---
 
-# 🔍 **3. Hands-on: Building a Simple ML Model on CSUSB HPC**  
+# 🔍 **4. Hands-on: Building a Simple ML Model on a HPC**  
 
 ### 🚀 **Step 1: Access the HPC System**  
 1️⃣ Open your browser and go to **[HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
 2️⃣ Log in.  
-3️⃣ Launch a Jupyter Notebook instance. 
+3️⃣ Launch a Jupyter Notebook instance.  
+
+🔹 **Why use Jupyter Notebook on HPC?**  
+- It lets us run Python code **easily**.  
+- It helps us **organize** our work.  
+- It connects directly to the **HPC system** to run models faster.  
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
-1️⃣ Open a new Jupyter Notebook.  
-2️⃣ Copy and paste the following code into a new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)**
 ```python
 import pandas as pd  # Pandas helps us work with data in tables (like spreadsheets).
 from sklearn.datasets import fetch_california_housing  # This gives us the California Housing dataset to train our model.
@@ -92,19 +97,16 @@ print(df.head())
 # Step 4: Choose 'AveRooms' as the feature (X) and 'House Value' as the target (y)
 X = df[['AveRooms']].values  # Use AveRooms to predict house prices
 y = df['House Value'].values  # House prices we want to predict
-```
 
+```  
 ▶ **Run the cell** and check the dataset!  
 
 ---
 
-# 🤖 **4. Training a Simple ML Model on HPC**  
+# 🤖 **5. Training a Simple ML Model on HPC**  
 
 ### 🔧 **Step 3: Train a Simple ML Model using Linear Regression**  
-1️⃣ Add a new code cell in your Jupyter Notebook.  
-2️⃣ Copy and paste the following code.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)**
 ```python
 import torch  # PyTorch helps us create and train machine learning models.
 import torch.nn as nn  # This part is specifically for building neural networks (models like linear regression).
@@ -160,27 +162,19 @@ for epoch in range(num_epochs):
     if (epoch+1) % 100 == 0:
         print(f'Epoch [{epoch+1}/{num_epochs}], Loss: {loss.item():.4f}')
 
-
 # Step 12: Evaluate the model on the test set (check how well it generalizes)
 with torch.no_grad():
     y_pred_test = model(X_test_tensor)  # Get predictions for the test data
     test_loss = criterion(y_pred_test, y_test_tensor)  # Calculate the loss on the test set
     print(f'Test Loss: {test_loss.item():.4f}')
-```
 
+```  
 ▶ **Run the cell** to train the ML model!  
-
-📌 **What’s Happening?** The model **learns** the pattern between age and scores!  
 
 ---
 
-# 🔮 **5. Making Predictions with ML**  
+# 🔮 **6. Making Predictions with HPC**  
 
-### **Step 4: Predict a Student's Score**  
-1️⃣ Add a new code cell in your Jupyter Notebook.  
-2️⃣ Copy and paste the following code.  
-
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)**
 ```python
 import numpy as np  # NumPy helps with numerical operations, like handling arrays.
 
@@ -198,25 +192,19 @@ predicted_price = model(scaled_15_rooms_tensor).item()  # Get the price predicti
 
 # Print the predicted price for a house with 15 rooms
 print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
-```
 
+```  
 ▶ **Run the cell** to see the prediction!  
 
-📌 **Expected Output:** Based on past data, the model will predict the house value of a 15-room home.  
-
-
-🎯 **Quick Challenge**
-* Change the number of rooms for the prediction and see the results change!
+🔹 **Why Use HPC Here?**  
+- Predicting for **one** house is fast 🏠💨  
+- But predicting for **millions** of houses is slow on a regular PC!  
+- HPC can handle **huge calculations quickly**! 🚀  
 
 ---
 
-# 🎨 **6. Visualizing ML Predictions**  
+# 🎨 **7. Visualizing ML Predictions**  
 
-### 📊 **Step 5: Create a Graph of the Model's Predictions**  
-1️⃣ Add a new code cell in your Jupyter Notebook.  
-2️⃣ Copy and paste the following code.  
-
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)**
 ```python
 import matplotlib.pyplot as plt  # This helps us create graphs to visualize the data and predictions.
 
@@ -247,28 +235,10 @@ plt.legend()  # Show the legend
 
 # Step 18: Display the plot
 plt.show()
-```
 
+```  
 ▶ **Run the cell** and check the graph! 🎨📊  
-
-📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.  
 
 ---
 
-# 🎯 **7. Wrap-Up & Next Steps**
-
-🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
-
-✅ Machine Learning helps computers learn from data 🤖📊  
-✅ Linear Regression finds patterns and predicts outcomes 📈  
-✅ We trained a simple ML model to predict test scores based on age 🏆  
-✅ We visualized predictions with a graph 🎨📊  
-
-🚀 **Next Workshop:**  **🧠 Deep Neural Network (DNN)** 🤖  
-
-# 🔗 Additional AI & HPC Resources 📚  
-- [HPC Portal](https://csusb-hpc.nrp-nautilus.io/)  
-- [Python for Beginners](https://www.python.org/doc/)  
-- [HPC & AI Guide](https://hpc-ai.org/)  
-
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
+🎉 **You did it!** Now you know how **HPC makes ML training faster**! Keep exploring AI, and see you at the next workshop! 🚀
