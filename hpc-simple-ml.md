@@ -68,16 +68,30 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)**
 ```python
-import pandas as pd  # Import Pandas for data handling
+import pandas as pd  # Pandas helps us work with data in tables (like spreadsheets).
+from sklearn.datasets import fetch_california_housing  # This gives us the California Housing dataset to train our model.
+from sklearn.model_selection import train_test_split  # This helps us split our data into a training set and a testing set.
+from sklearn.preprocessing import StandardScaler  # This helps to adjust the data to make it easier for the model to understand.
 
-# Create a small dataset
-data = pd.DataFrame({
-    'Age': [18, 20, 22, 24, 26, 28, 30],  # Input: Age of students
-    'Score': [70, 75, 78, 80, 85, 87, 90]  # Output: Test scores
-})
+# Step 1: Load the California Housing dataset from sklearn
+california_housing = fetch_california_housing()
 
-# Display the dataset
-data
+# We get the features (X) and target (y) values from the dataset
+X = california_housing.data  # Features (such as AveRooms, AveOccup, etc.)
+y = california_housing.target  # Target variable (house values)
+
+# Step 2: Convert the features and target to a pandas DataFrame for easier handling
+df = pd.DataFrame(X, columns=california_housing.feature_names)
+
+# Add the target values (house prices) to the DataFrame
+df['House Value'] = y
+
+# Step 3: Display the first few rows of the cleaned data to check our work
+print(df.head())
+
+# Step 4: Choose 'AveRooms' as the feature (X) and 'House Value' as the target (y)
+X = df[['AveRooms']].values  # Use AveRooms to predict house prices
+y = df['House Value'].values  # House prices we want to predict
 ```
 
 ▶ **Run the cell** and check the dataset!  
@@ -92,13 +106,66 @@ data
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)**
 ```python
-from sklearn.linear_model import LinearRegression  # Import ML model
+import torch  # PyTorch helps us create and train machine learning models.
+import torch.nn as nn  # This part is specifically for building neural networks (models like linear regression).
+import torch.optim as optim  # This part helps adjust the model during training to make it more accurate.
 
-X = data[['Age']].values  # Feature (Input: Age) converted to array
-y = data['Score'].values  # Target (Output: Score) converted to array
+# Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-model = LinearRegression()  # Create the model
-model.fit(X, y)  # Train the model
+# Step 6: Standardize (normalize) the data so that all features have a mean of 0 and a standard deviation of 1
+scaler = StandardScaler()  # Create a scaler object
+X_train_scaled = scaler.fit_transform(X_train)  # Fit and transform training data
+X_test_scaled = scaler.transform(X_test)        # Use the same transformation for test data
+
+# Step 7: Convert the scaled data into PyTorch tensors (which is the format the model uses)
+X_train_tensor = torch.tensor(X_train_scaled, dtype=torch.float32)
+X_test_tensor = torch.tensor(X_test_scaled, dtype=torch.float32)
+y_train_tensor = torch.tensor(y_train, dtype=torch.float32).view(-1, 1)  # Convert target to column vector
+y_test_tensor = torch.tensor(y_test, dtype=torch.float32).view(-1, 1)    # Convert target to column vector
+
+# Step 8: Define the linear regression model (a simple neural network with 1 layer)
+class LinearRegressionModel(nn.Module):
+    def __init__(self, input_dim):
+        super(LinearRegressionModel, self).__init__()
+        self.linear = nn.Linear(input_dim, 1)  # Define the linear layer
+
+    def forward(self, x):
+        return self.linear(x)  # Return the model's output
+
+# Step 9: Instantiate the model (create an object of the LinearRegressionModel class)
+model = LinearRegressionModel(X_train.shape[1])  # input_dim is the number of features in X
+
+# Step 10: Define the loss function (how we measure the error) and optimizer (how we adjust the model)
+criterion = nn.MSELoss()  # Mean Squared Error loss function
+optimizer = optim.SGD(model.parameters(), lr=0.01)  # Stochastic Gradient Descent optimizer
+
+# Step 11: Train the model
+num_epochs = 1000  # Number of times we will loop through the training data
+for epoch in range(num_epochs):
+    # Forward pass: Compute predicted y by passing X through the model
+    y_pred = model(X_train_tensor)
+
+    # Calculate the loss (how far off our predictions are)
+    loss = criterion(y_pred, y_train_tensor)
+
+    # Backward pass: Calculate gradients
+    optimizer.zero_grad()  # Clear previous gradients
+    loss.backward()        # Backpropagate the gradients
+
+    # Update the model's weights based on the gradients
+    optimizer.step()
+
+    # Print loss every 100 epochs to see the progress
+    if (epoch+1) % 100 == 0:
+        print(f'Epoch [{epoch+1}/{num_epochs}], Loss: {loss.item():.4f}')
+
+
+# Step 12: Evaluate the model on the test set (check how well it generalizes)
+with torch.no_grad():
+    y_pred_test = model(X_test_tensor)  # Get predictions for the test data
+    test_loss = criterion(y_pred_test, y_test_tensor)  # Calculate the loss on the test set
+    print(f'Test Loss: {test_loss.item():.4f}')
 ```
 
 ▶ **Run the cell** to train the ML model!  
@@ -115,13 +182,31 @@ model.fit(X, y)  # Train the model
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)**
 ```python
-predicted_score = model.predict([[25]])  # Predict score for age 25
-print("Predicted Score for Age 25:", predicted_score[0])
+import numpy as np  # NumPy helps with numerical operations, like handling arrays.
+
+# Step 13: Make predictions on the training set
+with torch.no_grad():
+    y_pred_train = model(X_train_tensor)  # Get predictions for the training data
+
+# Step 14: Predict the price for a house with 15 rooms
+# First, scale the input value (15 rooms) using the same scaler
+scaled_15_rooms = scaler.transform([[15]])  # 15 is the number of rooms we want to predict for
+
+# Convert the scaled value to a PyTorch tensor and make the prediction
+scaled_15_rooms_tensor = torch.tensor(scaled_15_rooms, dtype=torch.float32)
+predicted_price = model(scaled_15_rooms_tensor).item()  # Get the price prediction for 15 rooms
+
+# Print the predicted price for a house with 15 rooms
+print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
 ```
 
 ▶ **Run the cell** to see the prediction!  
 
-📌 **Expected Output:** Based on past data, the model will predict a test score for a 25-year-old student.  
+📌 **Expected Output:** Based on past data, the model will predict the house value of a 15-room home.  
+
+
+🎯 **Quick Challenge**
+* Change the number of rooms for the prediction and see the results change!
 
 ---
 
@@ -133,34 +218,34 @@ print("Predicted Score for Age 25:", predicted_score[0])
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)**
 ```python
-import matplotlib.pyplot as plt  # Import plotting library
-import numpy as np  # Import numpy for calculations
+import matplotlib.pyplot as plt  # This helps us create graphs to visualize the data and predictions.
 
-# Generate a smooth range of age values from 18 to 30 (100 points in between)
-age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Reshape to match model input format
+# Step 15: Plot the results
+plt.figure(figsize=(8, 6))  # Set the size of the plot
 
-# Predict scores for these age values using the trained model
-predicted_scores = model.predict(age_range)   
+# Plot the original data (scatter plot of AveRooms vs House Value)
+plt.scatter(df['AveRooms'], df['House Value'], alpha=0.5, label="Data points")
 
-# Create a scatter plot of the actual data (blue dots)
-plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
+# Step 16: Plot the regression line
+# Sort the 'AveRooms' values so we can plot the regression line in a smooth manner
+sorted_ave_rooms = np.sort(df['AveRooms'])
 
-# Draw the prediction line (red) showing how the model predicts scores
-plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
+# Scale the sorted AveRooms values (so they match the model's input format)
+scaled_ave_rooms = scaler.transform(sorted_ave_rooms.reshape(-1, 1))
 
-# Label the x-axis as "Age"
-plt.xlabel('Age')
+# Get the predicted house values for the sorted, scaled 'AveRooms'
+predicted_house_value = model(torch.tensor(scaled_ave_rooms, dtype=torch.float32)).detach().numpy()
 
-# Label the y-axis as "Score"
-plt.ylabel('Score')
+# Plot the regression line (predicted values)
+plt.plot(sorted_ave_rooms, predicted_house_value, color='red', label='Regression Line', linewidth=2)
 
-# Set a title for the graph
-plt.title('ML Model: Predicting Scores Based on Age')
+# Step 17: Add labels and title to the plot
+plt.title('AveRooms vs House Value with Linear Regression Line')
+plt.xlabel('Average Rooms')
+plt.ylabel('House Value (100,000)')
+plt.legend()  # Show the legend
 
-# Add a legend to explain the blue dots and red line
-plt.legend()
-
-# Display the graph
+# Step 18: Display the plot
 plt.show()
 ```
 
@@ -168,10 +253,6 @@ plt.show()
 
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.  
 
-
-🎯 **Quick Challenge**
-* Go back to the first code cell and make changes to the dataset.
-* **Rerun all the cells** (▶) and observe how the results evolve!
 ---
 
 # 🎯 **7. Wrap-Up & Next Steps**
@@ -183,7 +264,7 @@ plt.show()
 ✅ We trained a simple ML model to predict test scores based on age 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:**  🧠 Deep Neural Network (DNN)** 🤖  
+🚀 **Next Workshop:**  **🧠 Deep Neural Network (DNN)** 🤖  
 
 # 🔗 Additional AI & HPC Resources 📚  
 - [HPC Portal](https://csusb-hpc.nrp-nautilus.io/)  
