@@ -270,7 +270,7 @@ plt.show()
 
 # 🔗 Additional AI & HPC Resources 📚  
 - [HPC Portal](https://csusb-hpc.nrp-nautilus.io/)  
-- [Python for Beginners](https://www.python.org/doc/)  
-- [HPC & AI Guide](https://hpc-ai.org/)  
+- [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
+- [HPC for Beginners](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
 
 🎉 **You did it!** Now you know how **HPC makes ML training faster**! Keep exploring AI, and see you at the next workshop! 🚀
