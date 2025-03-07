@@ -1,20 +1,21 @@
-# 🚀✨ **HPC Workshop: 🤖 Scalable ML Training!** ✨🚀  
+# 🚀✨ **HPC Workshop 3: 🤖 Simple ML Model!** ✨🚀  
 
 ---
 
 # 🎯 **Goal**  
-🎉 Welcome to the world of High-Performance Computing (HPC) and AI! In this hands-on workshop, you'll learn how to **build, train, and run a Machine Learning (ML) model on an HPC cluster**. Unlike local setups, we will leverage HPC resources to **scale ML training efficiently**. 🤖📊  
+🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python on an **HPC system**. No prior experience is needed—just curiosity and excitement! 🤖📊  
 
 ---
 
 # 📌 **What You Will Learn** 🧠💡  
-✅ What a Machine Learning (ML) model is 🏢  
-✅ How to prepare and clean data for ML 🗂️  
+✅ What a Machine Learning (ML) model is 🏗️  
+✅ How to prepare and clean data for ML 📂  
+✅ How to import data for ML 📥  
 ✅ What **Linear Regression** is and how it works 📈  
-✅ How to train a **simple ML model** on an HPC cluster 🤖  
-✅ How to use **Jupyter on HPC** for interactive computing 🌐  
-✅ How to run ML workloads using **parallel computing** ⚖️  
+✅ How to train a **simple ML model** 🤖  
+✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
+✅ Hands-on coding with **CSUSB HPC system** 🚀  
 
 ---
 
@@ -23,8 +24,8 @@
 A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
 💡 **Where is ML used?**  
-- 🛎️ **Amazon & Shopify** → Suggests products based on your shopping history  
-- 🎥 **Netflix & YouTube** → Recommends movies & videos you might like  
+- 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
+- 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
 - 📸 **Face Unlock** → Recognizes your face using AI  
 
 💡 **Quick Thought:** Can you think of other places you see ML in action? 🤔  
@@ -42,25 +43,29 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 📌 **Pattern:** As **age increases, scores increase**.  
 📌 **Linear Regression** finds the best rule (line) to predict new scores.  
 
----
+### 🎨 **Visual Example:**  
+- 🔵 **Dots** = Real student scores from past data  
+- 📍📍📍 **Red Line** = The best prediction rule  
 
-# 🛠️ **3. Setting Up Jupyter on an HPC Cluster**  
-### 🚀 **Step 1: Load Jupyter and Required Modules**  
-Connect to your HPC cluster using SSH and run the following commands:  
-```bash
-module load python/3.10  
-module load jupyter  
-jupyter-lab --no-browser --port=8888  
-```
+📌 **Super Simple Math (No Formulas!):**  
+- If each extra year **adds** about **2 points** to the score…  
+- Then a **25-year-old** might score **82 points** (based on the pattern).  
 
-Follow the displayed instructions to open Jupyter in your web browser.
+💡 **That’s Linear Regression!** 🎉  
 
 ---
 
-# 🤖 **4. Training a Simple ML Model on HPC**  
+# 🔍 **3. Hands-on: Building a Simple ML Model on CSUSB HPC**  
 
-### 🛠️ **Step 2: Load and Explore the Dataset**  
-Create a new Jupyter Notebook and add the following code:  
+### 🚀 **Step 1: Access the CSUSB HPC System**  
+1️⃣ Open your browser and go to **[[CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/)](https://csusb-hpc.nrp-nautilus.io/)**.  
+2️⃣ Log in using your institutional credentials.  
+3️⃣ Launch a Jupyter Notebook instance on the HPC cluster.  
+
+### 💾 **Step 2: Load and Explore the Dataset**  
+1️⃣ Open a new Jupyter Notebook.  
+2️⃣ Copy and paste the following code into a new code cell.  
+
 ```python
 import pandas as pd  # Import Pandas for data handling
 
@@ -78,12 +83,14 @@ data
 
 ---
 
-### 🛠️ **Step 3: Train a Parallelized ML Model using Linear Regression**  
+# 🤖 **4. Training a Simple ML Model on HPC**  
 
-Modify your notebook to train the ML model using **HPC resources**:  
+### 🔧 **Step 3: Train a Simple ML Model using Linear Regression**  
+1️⃣ Add a new code cell in your Jupyter Notebook.  
+2️⃣ Copy and paste the following code.  
+
 ```python
 from sklearn.linear_model import LinearRegression  # Import ML model
-from joblib import Parallel, delayed  # Import parallel computing library
 
 X = data[['Age']].values  # Feature (Input: Age) converted to array
 y = data['Score'].values  # Target (Output: Score) converted to array
@@ -94,66 +101,69 @@ model.fit(X, y)  # Train the model
 
 ▶ **Run the cell** to train the ML model!  
 
-📌 **What's Happening?** The model **learns** the pattern between age and scores!  
+📌 **What’s Happening?** The model **learns** the pattern between age and scores!  
 
 ---
 
-# 🔮 **5. Making Predictions with ML on HPC**  
+# 🔮 **5. Making Predictions with ML**  
 
-### 🎉 **Step 4: Predict a Student's Score Using Parallel Processing**  
-Modify your notebook to enable parallel computing:  
+### **Step 4: Predict a Student's Score**  
+1️⃣ Add a new code cell in your Jupyter Notebook.  
+2️⃣ Copy and paste the following code.  
+
 ```python
-def predict_score(age):
-    return model.predict([[age]])[0]
-
-ages_to_predict = [25, 27, 29, 31]
-predicted_scores = Parallel(n_jobs=4)(delayed(predict_score)(age) for age in ages_to_predict)
-
-for age, score in zip(ages_to_predict, predicted_scores):
-    print(f"Predicted Score for Age {age}: {score}")
+predicted_score = model.predict([[25]])  # Predict score for age 25
+print("Predicted Score for Age 25:", predicted_score[0])
 ```
 
-▶ **Run the cell** to see parallelized predictions!  
+▶ **Run the cell** to see the prediction!  
+
+📌 **Expected Output:** Based on past data, the model will predict a test score for a 25-year-old student.  
 
 ---
 
-# 🎨 **6. Visualizing HPC ML Predictions**  
+# 🎨 **6. Visualizing ML Predictions**  
 
-### 📊 **Step 5: Create a Graph of Predictions**  
+### 📊 **Step 5: Create a Graph of the Model's Predictions**  
+1️⃣ Add a new code cell in your Jupyter Notebook.  
+2️⃣ Copy and paste the following code.  
+
 ```python
 import matplotlib.pyplot as plt  # Import plotting library
 import numpy as np  # Import numpy for calculations
 
-age_range = np.linspace(18, 30, 100).reshape(-1, 1)  
+age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Generate age values
 predicted_scores = model.predict(age_range)  
 
 plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
 plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
 plt.xlabel('Age')
 plt.ylabel('Score')
-plt.title('HPC ML Model: Predicting Scores Based on Age')
+plt.title('ML Model: Predicting Scores Based on Age')
 plt.legend()
 plt.show()
 ```
 
-▶ **Run the cell** to visualize the model’s predictions!  
+▶ **Run the cell** and check the graph! 🎨📊  
+
+📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.  
 
 ---
 
-# 🎯 **7. Wrap-Up & Next Steps**  
+# 🎯 **7. Wrap-Up & Next Steps**
 
-🎉 Amazing work! You just trained and tested an ML model on an **HPC cluster**! Here’s what we covered:  
+🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
 
-✅ HPC clusters accelerate ML workloads 🚀  
-✅ Jupyter makes interactive computing easy 🌐  
-✅ Parallel computing speeds up predictions ⚖️  
-✅ Visualization helps interpret ML models 🎨  
+✅ Machine Learning helps computers learn from data 🤖📊  
+✅ Linear Regression finds patterns and predicts outcomes 📈  
+✅ We trained a simple ML model to predict test scores based on age 🏆  
+✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** Advanced Deep Learning on HPC! 🤖  
+🚀 **Next Workshop:** Exploring **More Advanced AI Models on HPC!** 🤖  
 
-📚 Additional HPC & AI Resources:  
-- [[Jupyter on HPC](https://jupyter.org/)](https://jupyter.org/)  
-- [[Parallel Computing with Joblib](https://joblib.readthedocs.io/)](https://joblib.readthedocs.io/)  
-- [[Scikit-learn Documentation](https://scikit-learn.org/)](https://scikit-learn.org/)  
+🔗 Additional AI & HPC Resources 📚  
+- [[CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/)](https://csusb-hpc.nrp-nautilus.io/)  
+- [[Python for Beginners](https://www.python.org/doc/)](https://www.python.org/doc/)  
+- [[HPC & AI Guide](https://hpc-ai.org/)](https://hpc-ai.org/)  
 
-🌟 Keep exploring HPC-powered AI, and see you at the next workshop! 🚀
+🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
