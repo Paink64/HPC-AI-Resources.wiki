@@ -166,9 +166,7 @@ plt.show()
 ▶ **Click Run** (▶) and check the graph! 🎨📊  
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
-🎯 **Quick Challenge** 🏆
-Go back to the first code cell and make changes to the dataset.
-Rerun all the cells (▶) and observe how the results evolve!
+🎯 **Challenge**
 * Go back to the first code cell and make changes to the dataset.
 * **Rerun all the cells** (▶) and observe how the results evolve!
 ---
@@ -182,12 +180,11 @@ Rerun all the cells (▶) and observe how the results evolve!
 ✅ We trained a simple ML model to predict test scores based on age 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 Next Workshop: Exploring More Advanced AI Models! 🤖  
+🚀 Next Workshop: 🧠 Deep Neural Network (DNN)  
 
-🔗 Additional AI Resources 📚  
+# 🔗 Additional AI Resources 📚  
 - [Google Colab Guide](https://colab.research.google.com/)  
 - [Python for Beginners](https://www.python.org/doc/)  
 - [AI for Kids](https://ai4k12.org/)  
 
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀  
-🚀 **Next Workshop:** Exploring **More Advanced AI Models!** 🤖
+🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
