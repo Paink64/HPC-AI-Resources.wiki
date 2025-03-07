@@ -101,6 +101,8 @@ y = df['House Value'].values  # House prices we want to predict
 ```  
 ▶ **Run the cell** and check the dataset!  
 
+
+📌 Expected Output: A table displaying the first 5 data entries from the data set. 
 ---
 
 # 🤖 **5. Training a Simple ML Model on HPC**  
@@ -196,6 +198,11 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 ```  
 ▶ **Run the cell** to see the prediction!  
 
+📌 **Expected Output:** Based on past data, the model will predict the house value of a 15-room home.  
+
+🎯 **Quick Challenge**
+* Change the number of rooms for the prediction and see the results change!
+
 🔹 **Why Use HPC Here?**  
 - Predicting for **one** house is fast 🏠💨  
 - But predicting for **millions** of houses is slow on a regular PC!  
@@ -239,6 +246,24 @@ plt.show()
 ```  
 ▶ **Run the cell** and check the graph! 🎨📊  
 
+📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend. 
+
 ---
+
+# 🎯 **7. Wrap-Up & Next Steps**
+
+🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
+
+✅ Machine Learning helps computers learn from data 🤖📊  
+✅ Linear Regression finds patterns and predicts outcomes 📈  
+✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
+✅ We visualized predictions with a graph 🎨📊  
+
+🚀 **Next Workshop:**  **🧠 Deep Neural Network (DNN)** 🤖  
+
+# 🔗 Additional AI & HPC Resources 📚  
+- [HPC Portal](https://csusb-hpc.nrp-nautilus.io/)  
+- [Python for Beginners](https://www.python.org/doc/)  
+- [HPC & AI Guide](https://hpc-ai.org/)  
 
 🎉 **You did it!** Now you know how **HPC makes ML training faster**! Keep exploring AI, and see you at the next workshop! 🚀
