@@ -16,7 +16,7 @@
 ✅ Why HPC makes ML training **faster and better** ⚡  
 ✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
-✅ Hands-on coding with **CSUSB HPC system** 🚀  
+✅ Hands-on coding with **HPC system** 🚀  
 
 ---
 
@@ -39,7 +39,11 @@ High-Performance Computing (HPC) is like a **supercomputer** that can do many ca
 ✅ Work with **bigger datasets** 📊  
 ✅ Run **complex AI programs** 🤖  
 
-Think of HPC like a **team of super-fast chefs** cooking a huge meal together instead of **one person** doing all the work. 🚀  
+### 💡 **Think of HPC Like a Super-Powered Kitchen**  
+Imagine making **100 pizzas** by yourself. It would take **forever**! 🍕😫  
+Now imagine you have **100 chefs** working together—that's **HPC**! They divide the work, cook faster, and get the job done efficiently. 🔥👨‍🍳  
+
+In the same way, HPC **splits big ML tasks** across many powerful computers, making them run **much faster**! 🚀  
 
 ---
 
@@ -175,6 +179,12 @@ with torch.no_grad():
 
 📌 Expected Output: How far off the predictions are after training with the data every 100 times.
 
+🔹 Why Use HPC Here?
+
+- Training a model on a regular laptop could take hours! 🕒
+
+- On HPC, it can take minutes! ⚡
+
 ---
 
 # 🔮 **6. Making Predictions with HPC**  
@@ -204,11 +214,6 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 
 🎯 **Quick Challenge**
 * Change the number of rooms for the prediction and see the results change!
-
-🔹 **Why Use HPC Here?**  
-- Predicting for **one** house is fast 🏠💨  
-- But predicting for **millions** of houses is slow on a regular PC!  
-- HPC can handle **huge calculations quickly**! 🚀  
 
 ---
 
