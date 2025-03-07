@@ -1,133 +1,159 @@
-# 🤖 AI for Everyone: Building Your First Machine Learning Model 📊
-
-Machine Learning (ML) is a powerful tool that helps computers recognize patterns, make predictions, and automate tasks. This session is designed for beginners, guiding them through the process of building their first ML model using simple, real-world examples. By the end, participants will understand how ML works and gain hands-on experience.
+# 🚀✨ **HPC Workshop: 🤖 Scalable ML Training!** ✨🚀  
 
 ---
 
-## 🎯 **What You’ll Learn**
-
-- **What is Machine Learning (ML)?** 🤖
-- **Supervised vs. Unsupervised Learning** 📊
-- **How to Train a Simple ML Model** 🛠️
-- **Using Scikit-learn to Build Models** 🧑‍💻
-- **How to Evaluate Model Performance** ✅
+# 🎯 **Goal**  
+🎉 Welcome to the world of High-Performance Computing (HPC) and AI! In this hands-on workshop, you'll learn how to **build, train, and run a Machine Learning (ML) model on an HPC cluster**. Unlike local setups, we will leverage HPC resources to **scale ML training efficiently**. 🤖📊  
 
 ---
 
-## 🚀 **Why Machine Learning Matters?** 🌟
-
-- **Automates tasks** and improves efficiency across industries.
-- **Predicts trends** and helps businesses make smarter decisions.
-- **Powers innovations** like self-driving cars and medical diagnostics.
-
----
-
-## 🛠️ **What You’ll Need**
-
-- A Docker image with **Python installed** 🖥️
-- **Jupyter Notebook** 💻
-- Basic understanding of numbers and logic 🧠
-- Curiosity to explore AI! 🌍
+# 📌 **What You Will Learn** 🧠💡  
+✅ What a Machine Learning (ML) model is 🏢  
+✅ How to prepare and clean data for ML 🗂️  
+✅ What **Linear Regression** is and how it works 📈  
+✅ How to train a **simple ML model** on an HPC cluster 🤖  
+✅ How to use **Jupyter on HPC** for interactive computing 🌐  
+✅ How to run ML workloads using **parallel computing** ⚖️  
+✅ How to visualize ML predictions 🎨📊  
 
 ---
 
-## 📚 **Topics Covered**
+# 🤖 **1. What is a Machine Learning (ML) Model?**  
+### **ML = Computers that Learn!** 💡  
+A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
-### 1. **What is Machine Learning (ML)?** 🤖
+💡 **Where is ML used?**  
+- 🛎️ **Amazon & Shopify** → Suggests products based on your shopping history  
+- 🎥 **Netflix & YouTube** → Recommends movies & videos you might like  
+- 📸 **Face Unlock** → Recognizes your face using AI  
 
-- ML is a way for computers to learn from **data** without being explicitly programmed.
-- Used in **healthcare, finance, social sciences, and more** to detect patterns and make predictions.
-- **Example**: Predicting house prices based on previous sales data.
-
----
-
-### 2. **Supervised vs. Unsupervised Learning** 📊
-
-- **Supervised Learning**: The model learns from labeled examples.
-  - **Example**: Predicting student grades based on past scores.
-- **Unsupervised Learning**: The model finds patterns without labels.
-  - **Example**: Grouping customers based on shopping behavior.
+💡 **Quick Thought:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
-### 3. **Training Your First ML Model** 🛠️
+# 📈 **2. What is Linear Regression?**  
+Linear Regression helps us **find patterns** in data and **make predictions** by drawing a straight line through the data points. 📊  
 
-We will use **Scikit-learn**, a popular Python library for ML. Try running this simple regression model:
+🔍 **Example:** Imagine tracking students’ ages and their test scores:  
+- A **20-year-old** scores **75 points**  
+- A **22-year-old** scores **78 points**  
+- A **24-year-old** scores **80 points**  
 
-```python
-import numpy as np
-import pandas as pd
-from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
-from sklearn.metrics import mean_squared_error
+📌 **Pattern:** As **age increases, scores increase**.  
+📌 **Linear Regression** finds the best rule (line) to predict new scores.  
 
-# Sample dataset: House sizes (sq ft) and prices ($)
-data = {'Size': [750, 800, 850, 900, 950, 1000, 1100, 1200],
-        'Price': [150000, 160000, 170000, 180000, 190000, 200000, 220000, 240000]}
-df = pd.DataFrame(data)
+---
 
-# Splitting data into training and testing sets
-X = df[['Size']]
-y = df['Price']
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-
-# Training the model
-model = LinearRegression()
-model.fit(X_train, y_train)
-
-# Making predictions
-y_pred = model.predict(X_test)
-
-# Evaluating the model
-mse = mean_squared_error(y_test, y_pred)
-print(f'Mean Squared Error: {mse}')
+# 🛠️ **3. Setting Up Jupyter on an HPC Cluster**  
+### 🚀 **Step 1: Load Jupyter and Required Modules**  
+Connect to your HPC cluster using SSH and run the following commands:  
+```bash
+module load python/3.10  
+module load jupyter  
+jupyter-lab --no-browser --port=8888  
 ```
 
----
-
-## 🎯 **Real-World Applications** 🌐
-
-- **Healthcare**: AI helps doctors diagnose diseases using patient data.
-- **Finance**: ML predicts stock trends and credit risks.
-- **Education**: AI personalizes learning based on student performance.
+Follow the displayed instructions to open Jupyter in your web browser.
 
 ---
 
-## 💡 **Quick Challenge** 🏆
+# 🤖 **4. Training a Simple ML Model on HPC**  
 
-Modify the dataset to predict **student test scores** based on study hours:
-
+### 🛠️ **Step 2: Load and Explore the Dataset**  
+Create a new Jupyter Notebook and add the following code:  
 ```python
-data = {'Study Hours': [1, 2, 3, 4, 5, 6, 7, 8],
-        'Score': [50, 55, 60, 65, 70, 75, 80, 85]}
+import pandas as pd  # Import Pandas for data handling
+
+# Create a small dataset
+data = pd.DataFrame({
+    'Age': [18, 20, 22, 24, 26, 28, 30],  # Input: Age of students
+    'Score': [70, 75, 78, 80, 85, 87, 90]  # Output: Test scores
+})
+
+# Display the dataset
+data
 ```
 
-Try running the model again and see how well it predicts student scores!
+▶ **Run the cell** and check the dataset!  
 
 ---
 
-## 🛠️ **Troubleshooting Tips** 🔧
+### 🛠️ **Step 3: Train a Parallelized ML Model using Linear Regression**  
 
-- **Predictions are inaccurate?** Try **adding more data** or adjusting model parameters.
+Modify your notebook to train the ML model using **HPC resources**:  
+```python
+from sklearn.linear_model import LinearRegression  # Import ML model
+from joblib import Parallel, delayed  # Import parallel computing library
+
+X = data[['Age']].values  # Feature (Input: Age) converted to array
+y = data['Score'].values  # Target (Output: Score) converted to array
+
+model = LinearRegression()  # Create the model
+model.fit(X, y)  # Train the model
+```
+
+▶ **Run the cell** to train the ML model!  
+
+📌 **What's Happening?** The model **learns** the pattern between age and scores!  
 
 ---
 
-## 📚 **Additional Resources** 🎓
+# 🔮 **5. Making Predictions with ML on HPC**  
 
-- [Scikit-learn Documentation](https://scikit-learn.org/stable/user_guide.html)
-- [Google Colab for ML](https://colab.research.google.com/)
-- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
+### 🎉 **Step 4: Predict a Student's Score Using Parallel Processing**  
+Modify your notebook to enable parallel computing:  
+```python
+def predict_score(age):
+    return model.predict([[age]])[0]
+
+ages_to_predict = [25, 27, 29, 31]
+predicted_scores = Parallel(n_jobs=4)(delayed(predict_score)(age) for age in ages_to_predict)
+
+for age, score in zip(ages_to_predict, predicted_scores):
+    print(f"Predicted Score for Age {age}: {score}")
+```
+
+▶ **Run the cell** to see parallelized predictions!  
 
 ---
 
-## ⭐ **Next Steps** 🚀
+# 🎨 **6. Visualizing HPC ML Predictions**  
 
-- Experiment with different datasets.
-- Try **classification models** to predict categories.
-- Explore **deep learning** for advanced AI models!
-- Head over to the next section: [🧠 Deep Neural Network (DNN)](https://github.com/Paink64/HPC-AI-Resources/wiki/hpc-dnn)
+### 📊 **Step 5: Create a Graph of Predictions**  
+```python
+import matplotlib.pyplot as plt  # Import plotting library
+import numpy as np  # Import numpy for calculations
+
+age_range = np.linspace(18, 30, 100).reshape(-1, 1)  
+predicted_scores = model.predict(age_range)  
+
+plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
+plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
+plt.xlabel('Age')
+plt.ylabel('Score')
+plt.title('HPC ML Model: Predicting Scores Based on Age')
+plt.legend()
+plt.show()
+```
+
+▶ **Run the cell** to visualize the model’s predictions!  
+
 ---
 
-## ❓ **Questions?** 🤔
+# 🎯 **7. Wrap-Up & Next Steps**  
 
-If you have any questions, feel free to ask! Let's build the future of AI together. 🚀
+🎉 Amazing work! You just trained and tested an ML model on an **HPC cluster**! Here’s what we covered:  
+
+✅ HPC clusters accelerate ML workloads 🚀  
+✅ Jupyter makes interactive computing easy 🌐  
+✅ Parallel computing speeds up predictions ⚖️  
+✅ Visualization helps interpret ML models 🎨  
+
+🚀 **Next Workshop:** Advanced Deep Learning on HPC! 🤖  
+
+📚 Additional HPC & AI Resources:  
+- [[Jupyter on HPC](https://jupyter.org/)](https://jupyter.org/)  
+- [[Parallel Computing with Joblib](https://joblib.readthedocs.io/)](https://joblib.readthedocs.io/)  
+- [[Scikit-learn Documentation](https://scikit-learn.org/)](https://scikit-learn.org/)  
+
+🌟 Keep exploring HPC-powered AI, and see you at the next workshop! 🚀
