@@ -76,6 +76,8 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
 
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb8808-b0a8-8002-b9de-e1ee09744f70)**
+
 ```python
 import pandas as pd  # Pandas helps us work with data in tables (like spreadsheets).
 from sklearn.datasets import fetch_california_housing  # This gives us the California Housing dataset to train our model.
@@ -112,6 +114,10 @@ y = df['House Value'].values  # House prices we want to predict
 # 🤖 **5. Training a Simple ML Model on HPC**  
 
 ### 🔧 **Step 3: Train a Simple ML Model using Linear Regression**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell. 
+
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb889f-c1d8-8002-ba5e-da7e1624e2ed)**
 
 ```python
 import torch  # PyTorch helps us create and train machine learning models.
@@ -188,6 +194,10 @@ with torch.no_grad():
 ---
 
 # 🔮 **6. Making Predictions with HPC**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb898d-1ab0-8002-b90a-3de4877cbdb1)**
 
 ```python
 import numpy as np  # NumPy helps with numerical operations, like handling arrays.
@@ -218,6 +228,10 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 ---
 
 # 🎨 **7. Visualizing ML Predictions**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb89d4-a3a4-8002-b25a-0b7fdd9b3815)**
 
 ```python
 import matplotlib.pyplot as plt  # This helps us create graphs to visualize the data and predictions.
