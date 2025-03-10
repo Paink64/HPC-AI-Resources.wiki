@@ -68,19 +68,22 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)**
 ```python
-import pandas as pd  # Import Pandas for data handling
+# Import Pandas for data handling
+import pandas as pd  
 
 # Create a small dataset
 data = pd.DataFrame({
-    'Age': [18, 20, 22, 24, 26, 28, 30],  # Input: Age of students
-    'Score': [70, 75, 78, 80, 85, 87, 90]  # Output: Test scores
+    # Input: Age of students
+    'Age': [18, 20, 22, 24, 26, 28, 30],
+    # Output: Test scores
+    'Score': [70, 75, 78, 80, 85, 87, 90]  
 })
 
 # Display the dataset
 data
 ```
 
-▶ **Click Run** (▶) and check the dataset!  
+3️⃣ **Click Run** (▶) and check the dataset!  
 
 ---
 
@@ -92,16 +95,21 @@ data
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)**
 ```python
-from sklearn.linear_model import LinearRegression  # Import ML model
+# Import ML model
+from sklearn.linear_model import LinearRegression  
 
-X = data[['Age']].values  # Feature (Input: Age) converted to array
-y = data['Score'].values  # Target (Output: Score) converted to array
+# Feature (Input: Age) converted to array
+X = data[['Age']].values  
+# Target (Output: Score) converted to array
+y = data['Score'].values  
 
-model = LinearRegression()  # Create the model
-model.fit(X, y)  # Train the model
+# Create the model
+model = LinearRegression()  
+# Train the model
+model.fit(X, y)  
 ```
 
-▶ Click **Run** (▶) to train the ML model!  
+3️⃣ Click **Run** (▶) to train the ML model!  
 
 📌 **What’s Happening?** The model **learns** the pattern between age and scores!  
 
@@ -115,11 +123,13 @@ model.fit(X, y)  # Train the model
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)**
 ```python
-predicted_score = model.predict([[25]])  # Predict score for age 25
+# Predict score for age 25 
+predicted_score = model.predict([[25]]) 
+# Print prediction
 print("Predicted Score for Age 25:", predicted_score[0])
 ```
 
-▶ Click **Run** (▶) to see the prediction!  
+3️⃣ Click **Run** (▶) to see the prediction!  
 
 📌 **Expected Output:** Based on past data, the model will predict a test score for a 25-year-old student.
 
@@ -133,8 +143,10 @@ print("Predicted Score for Age 25:", predicted_score[0])
 
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)**
 ```python
-import matplotlib.pyplot as plt  # Import plotting library
-import numpy as np  # Import numpy for calculations
+# Import plotting library 
+import matplotlib.pyplot as plt 
+# Import numpy for calculations 
+import numpy as np 
 
 # Generate a smooth range of age values from 18 to 30 (100 points in between)
 age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Reshape to match model input format
@@ -164,7 +176,7 @@ plt.legend()
 plt.show()
 ```
 
-▶ Click **Run** (▶) and check the graph! 🎨📊  
+3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
