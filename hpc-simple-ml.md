@@ -67,7 +67,9 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 ### 🚀 **Step 1: Access the HPC System**  
 1️⃣ Open your browser and go to **[HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
 2️⃣ Log in.  
-3️⃣ Launch a Jupyter Notebook instance.  
+3️⃣ Increase the number of GPUs.  
+4️⃣ Select Stack PySpark for the image.  
+5️⃣ Launch a Jupyter Notebook instance.  
 
 🔹 **Why use Jupyter Notebook on HPC?**  
 - It lets us run Python code **easily**.  
