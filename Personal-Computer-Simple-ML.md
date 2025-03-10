@@ -2,12 +2,12 @@
 
 ---
 
-# 🎯 **Goal**  
+## 🎯 **Goal**  
 🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python. No prior experience is needed—just curiosity and excitement! 🤖📊  
 
 ---
 
-# 📌 **What You Will Learn** 🧠💡  
+## 📌 **What You Will Learn** 🧠💡  
 ✅ What a Machine Learning (ML) model is 🏗️  
 ✅ How to prepare and clean data for ML 📂  
 ✅ How to import data for ML 📥  
@@ -19,7 +19,8 @@
 
 ---
 
-# 🤖 **1. What is a Machine Learning (ML) Model?**  
+## 🤖 **1. What is a Machine Learning (ML) Model?**  
+
 ### **ML = Computers that Learn!** 💡  
 A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
@@ -28,11 +29,11 @@ A **Machine Learning (ML) model** is a program that **learns from data** to make
 - 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
 - 📸 **Face Unlock** → Recognizes your face using AI  
 
-💡 **Quick Thought:** Can you think of other places you see ML in action? 🤔  
+💡 **Think:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
-# 📈 **2. What is Linear Regression?**  
+## 📈 **2. What is Linear Regression?**  
 Linear Regression helps us **find patterns** in data and **make predictions** by drawing a straight line through the data points. 📊  
 
 🔍 **Example:** Imagine tracking students’ ages and their test scores:  
@@ -55,7 +56,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ---
 
-# 🔍 **3. Hands-on: Building a Simple ML Model**  
+## 🔍 **3. Hands-on: Building a Simple ML Model**  
 
 ### 🚀 **Step 1: Open Google Colab**  
 1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
@@ -83,7 +84,7 @@ data
 
 ---
 
-# 🤖 **4. Training a Simple ML Model**  
+## 🤖 **4. Training a Simple ML Model**  
 
 ### 🔧 **Step 3: Train a Simple ML Model using Linear Regression**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -100,13 +101,13 @@ model = LinearRegression()  # Create the model
 model.fit(X, y)  # Train the model
 ```
 
-▶ **Click Run** (▶) to train the ML model!  
+▶ Click **Run** (▶) to train the ML model!  
 
 📌 **What’s Happening?** The model **learns** the pattern between age and scores!  
 
 ---
 
-# 🔮 **5. Making Predictions with ML**  
+## 🔮 **5. Making Predictions with ML**  
 
 ### **Step 4: Predict a Student's Score**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -118,13 +119,13 @@ predicted_score = model.predict([[25]])  # Predict score for age 25
 print("Predicted Score for Age 25:", predicted_score[0])
 ```
 
-▶ **Click Run** (▶) to see the prediction!  
+▶ Click **Run** (▶) to see the prediction!  
 
 📌 **Expected Output:** Based on past data, the model will predict a test score for a 25-year-old student.
 
 ---
 
-# 🎨 **6. Visualizing ML Predictions**  
+## 🎨 **6. Visualizing ML Predictions**  
 
 ### 📊 **Step 5: Create a Graph of the Model's Predictions**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -163,7 +164,7 @@ plt.legend()
 plt.show()
 ```
 
-▶ **Click Run** (▶) and check the graph! 🎨📊  
+▶ Click **Run** (▶) and check the graph! 🎨📊  
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
 🎯 **Challenge**
@@ -171,7 +172,7 @@ plt.show()
 * **Rerun all the cells** (▶) and observe how the results evolve!
 ---
 
-# 🎯 **7. Wrap-Up & Next Steps**
+## 🎯 **7. Wrap-Up & Next Steps**
 
 🎉 Great job! You just built, trained, and tested your first Machine Learning model! Here’s what we covered:
 
@@ -180,9 +181,9 @@ plt.show()
 ✅ We trained a simple ML model to predict test scores based on age 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 Next Workshop: 🧠 Deep Neural Network (DNN)  
+🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN)  
 
-# 🔗 Additional AI Resources 📚  
+🔗 **Additional AI Resources** 📚  
 - [Google Colab Guide](https://colab.research.google.com/)  
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
 
