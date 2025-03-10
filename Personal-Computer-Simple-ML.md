@@ -165,6 +165,7 @@ plt.show()
 ```
 
 ▶ Click **Run** (▶) and check the graph! 🎨📊  
+
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
 
 🎯 **Challenge**
