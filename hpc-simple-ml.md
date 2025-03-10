@@ -13,7 +13,7 @@
 ✅ How to import data for ML 📥  
 ✅ What **Linear Regression** is and how it works 📈  
 ✅ How to train a **simple ML model** using HPC 🤖  
-✅ Why HPC makes ML training **faster and better** ⚡  
+✅ Why HPC for ML training ⚡  
 ✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
 ✅ Hands-on coding with **HPC system** 🚀  
@@ -283,6 +283,7 @@ plt.show()
 
 🔗 **Additional AI & HPC Resources** 📚  
 - [Google Colab Guide](https://colab.research.google.com/)
+- [Google Colab Guide Machine Learning](https://colab.research.google.com/#scrollTo=OwuxHmxllTwN)
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
 - [HPC for Beginners](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
 
