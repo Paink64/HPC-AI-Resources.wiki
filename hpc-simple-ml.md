@@ -2,12 +2,12 @@
 
 ---
 
-# 🎯 **Goal**  
+## 🎯 **Goal**  
 🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python on an **HPC (High-Performance Computing) system**. No prior experience is needed—just curiosity and excitement! 🤖📊  
 
 ---
 
-# 📌 **What You Will Learn** 🧠💡  
+## 📌 **What You Will Learn** 🧠💡  
 ✅ What a Machine Learning (ML) model is 🏗️  
 ✅ How to prepare and clean data for ML 📂  
 ✅ How to import data for ML 📥  
@@ -20,7 +20,7 @@
 
 ---
 
-# 🤖 **1. What is a Machine Learning (ML) Model?**  
+## 🤖 **1. What is a Machine Learning (ML) Model?**  
 ### **ML = Computers that Learn!** 💡  
 A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
@@ -33,7 +33,7 @@ A **Machine Learning (ML) model** is a program that **learns from data** to make
 
 ---
 
-# ⚡ **2. Why Use HPC for Machine Learning?**  
+## ⚡ **2. Why Use HPC for Machine Learning?**  
 High-Performance Computing (HPC) is like a **supercomputer** that can do many calculations **very fast**. ML models need a lot of calculations, and normal computers can take a long time to process them. With HPC, we can:  
 ✅ Train ML models **faster** ⏩  
 ✅ Work with **bigger datasets** 📊  
@@ -47,7 +47,7 @@ In the same way, HPC **splits big ML tasks** across many powerful computers, mak
 
 ---
 
-# 📈 **3. What is Linear Regression?**  
+## 📈 **3. What is Linear Regression?**  
 Linear Regression helps us **find patterns** in data and **make predictions** by drawing a straight line through the data points. 📊  
 
 🔍 **Example:** Imagine tracking house features and their prices:  
@@ -62,7 +62,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ---
 
-# 🔍 **4. Hands-on: Building a Simple ML Model on a HPC**  
+## 🔍 **4. Hands-on: Building a Simple ML Model on a HPC**  
 
 ### 🚀 **Step 1: Access the HPC System**  
 1️⃣ Open your browser and go to **[HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
@@ -105,13 +105,13 @@ X = df[['AveRooms']].values  # Use AveRooms to predict house prices
 y = df['House Value'].values  # House prices we want to predict
 
 ```  
-▶ **Run the cell** and check the dataset!  
+▶ Click **Run** (▶) and check the dataset!  
 
 📌 Expected Output: A table displaying the first 5 data entries from the data set.
  
 ---
 
-# 🤖 **5. Training a Simple ML Model on HPC**  
+## 🤖 **5. Training a Simple ML Model on HPC**  
 
 ### 🔧 **Step 3: Train a Simple ML Model using Linear Regression**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -181,7 +181,7 @@ with torch.no_grad():
     print(f'Test Loss: {test_loss.item():.4f}')
 
 ```  
-▶ **Run the cell** to train the ML model!  
+▶ Click **Run** (▶) to train the ML model!  
 
 📌 Expected Output: How far off the predictions are after training with the data every 100 times.
 
@@ -193,7 +193,7 @@ with torch.no_grad():
 
 ---
 
-# 🔮 **6. Making Predictions with HPC**  
+## 🔮 **6. Making Predictions with HPC**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
@@ -218,7 +218,7 @@ predicted_price = model(scaled_15_rooms_tensor).item()  # Get the price predicti
 print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
 
 ```  
-▶ **Run the cell** to see the prediction!  
+▶ Click **Run** (▶) to see the prediction!  
 
 📌 **Expected Output:** Based on past data, the model will predict the house value of a 15-room home.  
 
@@ -227,7 +227,7 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 
 ---
 
-# 🎨 **7. Visualizing ML Predictions**  
+## 🎨 **7. Visualizing ML Predictions**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
@@ -265,13 +265,13 @@ plt.legend()  # Show the legend
 plt.show()
 
 ```  
-▶ **Run the cell** and check the graph! 🎨📊  
+▶ Click **Run** (▶) and check the graph! 🎨📊  
 
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend. 
 
 ---
 
-# 🎯 **7. Wrap-Up & Next Steps**
+## 🎯 **8. Wrap-Up & Next Steps**
 
 🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
 
@@ -280,11 +280,11 @@ plt.show()
 ✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:**  **🧠 Deep Neural Network (DNN)** 🤖  
+🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN) 🤖  
 
-# 🔗 Additional AI & HPC Resources 📚  
+🔗 **Additional AI & HPC Resources** 📚  
 - [HPC Portal](https://csusb-hpc.nrp-nautilus.io/)  
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
 - [HPC for Beginners](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
 
-🎉 **You did it!** Now you know how **HPC makes ML training faster**! Keep exploring AI, and see you at the next workshop! 🚀
+🎉 You did it! Now you know how HPC makes ML training faster! Keep exploring AI, and see you at the next workshop! 🚀
