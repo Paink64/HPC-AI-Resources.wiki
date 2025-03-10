@@ -186,6 +186,7 @@ plt.show()
 
 🔗 **Additional AI Resources** 📚  
 - [Google Colab Guide](https://colab.research.google.com/)  
+- [Google Colab Guide Machine Learning](https://colab.research.google.com/#scrollTo=OwuxHmxllTwN)
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
