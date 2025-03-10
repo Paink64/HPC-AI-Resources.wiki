@@ -9,13 +9,11 @@
 
 ## 📌 **What You Will Learn** 🧠💡  
 ✅ What a Machine Learning (ML) model is 🏗️  
-✅ How to prepare and clean data for ML 📂  
-✅ How to import data for ML 📥  
 ✅ What **Linear Regression** is and how it works 📈  
+✅ How to prepare data for ML 📂  
 ✅ How to train a **simple ML model** 🤖  
 ✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
-✅ Hands-on coding with **Google Colab** for easy Python use 🚀  
 
 ---
 
