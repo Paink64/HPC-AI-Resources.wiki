@@ -188,7 +188,6 @@ with torch.no_grad():
 🔹 Why Use HPC Here?
 
 - Training a model on a regular laptop could take hours! 🕒
-
 - On HPC, it can take minutes! ⚡
 
 ---
