@@ -282,8 +282,6 @@ plt.show()
 🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN) 🤖  
 
 🔗 **Additional AI & HPC Resources** 📚  
-- [Google Colab Guide](https://colab.research.google.com/)
-- [Google Colab Guide Machine Learning](https://colab.research.google.com/#scrollTo=OwuxHmxllTwN)
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
 - [HPC for Beginners](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
 
