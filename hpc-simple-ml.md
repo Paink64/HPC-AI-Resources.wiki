@@ -308,7 +308,7 @@ plt.show()
 ✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN) 🤖  
+🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN)   
 
 🔗 **Additional AI & HPC Resources** 📚  
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
