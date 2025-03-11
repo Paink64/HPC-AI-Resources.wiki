@@ -12,7 +12,7 @@
 ✅ Why HPC for ML training ⚡  
 ✅ What **Linear Regression** is and how it works 📈  
 ✅ How to import data for ML 📥  
-✅ How to train a **simple ML model** using HPC 🤖
+✅ How to train a **simple ML model** using HPC 🤖  
 ✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
 
@@ -283,6 +283,8 @@ plt.show()
 
 🔗 **Additional AI & HPC Resources** 📚  
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
-- [HPC for Beginners](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
+- [Jupyter for Beginners](https://jupyter-notebook.readthedocs.io/en/latest/notebook.html)  
+- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)  
+- [Microsoft Learn - Introduction to high-performance computing (HPC) on Azure](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
 
 🎉 You did it! Now you know how HPC makes ML training faster! Keep exploring AI, and see you at the next workshop! 🚀
