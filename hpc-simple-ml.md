@@ -9,14 +9,12 @@
 
 ## 📌 **What You Will Learn** 🧠💡  
 ✅ What a Machine Learning (ML) model is 🏗️  
-✅ How to prepare and clean data for ML 📂  
-✅ How to import data for ML 📥  
-✅ What **Linear Regression** is and how it works 📈  
-✅ How to train a **simple ML model** using HPC 🤖  
 ✅ Why HPC for ML training ⚡  
+✅ What **Linear Regression** is and how it works 📈  
+✅ How to import data for ML 📥  
+✅ How to train a **simple ML model** using HPC 🤖
 ✅ How to make predictions with the model 🔮  
 ✅ How to visualize ML predictions 🎨📊  
-✅ Hands-on coding with **HPC system** 🚀  
 
 ---
 
@@ -107,7 +105,7 @@ X = df[['AveRooms']].values  # Use AveRooms to predict house prices
 y = df['House Value'].values  # House prices we want to predict
 
 ```  
-▶ Click **Run** (▶) and check the dataset!  
+1️⃣ Click **Run** (▶) and check the dataset!  
 
 📌 Expected Output: A table displaying the first 5 data entries from the data set.
  
@@ -183,7 +181,7 @@ with torch.no_grad():
     print(f'Test Loss: {test_loss.item():.4f}')
 
 ```  
-▶ Click **Run** (▶) to train the ML model!  
+3️⃣ Click **Run** (▶) to train the ML model!  
 
 📌 Expected Output: How far off the predictions are after training with the data every 100 times.
 
@@ -219,7 +217,7 @@ predicted_price = model(scaled_15_rooms_tensor).item()  # Get the price predicti
 print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
 
 ```  
-▶ Click **Run** (▶) to see the prediction!  
+3️⃣ Click **Run** (▶) to see the prediction!  
 
 📌 **Expected Output:** Based on past data, the model will predict the house value of a 15-room home.  
 
@@ -266,7 +264,7 @@ plt.legend()  # Show the legend
 plt.show()
 
 ```  
-▶ Click **Run** (▶) and check the graph! 🎨📊  
+3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
 📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend. 
 
