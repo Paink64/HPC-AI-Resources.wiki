@@ -79,17 +79,23 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67cb8808-b0a8-8002-b9de-e1ee09744f70)**
 
 ```python
-import pandas as pd  # Pandas helps us work with data in tables (like spreadsheets).
-from sklearn.datasets import fetch_california_housing  # This gives us the California Housing dataset to train our model.
-from sklearn.model_selection import train_test_split  # This helps us split our data into a training set and a testing set.
-from sklearn.preprocessing import StandardScaler  # This helps to adjust the data to make it easier for the model to understand.
+# Pandas helps us work with data in tables (like spreadsheets).
+import pandas as pd  
+# This gives us the California Housing dataset to train our model.
+from sklearn.datasets import fetch_california_housing  
+# This helps us split our data into a training set and a testing set.
+from sklearn.model_selection import train_test_split  
+# This helps to adjust the data to make it easier for the model to understand.
+from sklearn.preprocessing import StandardScaler  
 
 # Step 1: Load the California Housing dataset from sklearn
 california_housing = fetch_california_housing()
 
 # We get the features (X) and target (y) values from the dataset
-X = california_housing.data  # Features (such as AveRooms, AveOccup, etc.)
-y = california_housing.target  # Target variable (house values)
+# Features (such as AveRooms, AveOccup, etc.)
+X = california_housing.data  
+# Target variable (house values)
+y = california_housing.target  
 
 # Step 2: Convert the features and target to a pandas DataFrame for easier handling
 df = pd.DataFrame(X, columns=california_housing.feature_names)
@@ -101,8 +107,10 @@ df['House Value'] = y
 print(df.head())
 
 # Step 4: Choose 'AveRooms' as the feature (X) and 'House Value' as the target (y)
-X = df[['AveRooms']].values  # Use AveRooms to predict house prices
-y = df['House Value'].values  # House prices we want to predict
+# Use AveRooms to predict house prices
+X = df[['AveRooms']].values  
+# House prices we want to predict
+y = df['House Value'].values  
 
 ```  
 1️⃣ Click **Run** (▶) and check the dataset!  
@@ -120,42 +128,55 @@ y = df['House Value'].values  # House prices we want to predict
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67cb889f-c1d8-8002-ba5e-da7e1624e2ed)**
 
 ```python
-import torch  # PyTorch helps us create and train machine learning models.
-import torch.nn as nn  # This part is specifically for building neural networks (models like linear regression).
-import torch.optim as optim  # This part helps adjust the model during training to make it more accurate.
+# PyTorch helps us create and train machine learning models.
+import torch  
+# This part is specifically for building neural networks (models like linear regression).
+import torch.nn as nn  
+# This part helps adjust the model during training to make it more accurate.
+import torch.optim as optim  
 
 # Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
 # Step 6: Standardize (normalize) the data so that all features have a mean of 0 and a standard deviation of 1
-scaler = StandardScaler()  # Create a scaler object
-X_train_scaled = scaler.fit_transform(X_train)  # Fit and transform training data
-X_test_scaled = scaler.transform(X_test)        # Use the same transformation for test data
+# Create a scaler object
+scaler = StandardScaler()  
+# Fit and transform training data
+X_train_scaled = scaler.fit_transform(X_train)  
+# Use the same transformation for test data
+X_test_scaled = scaler.transform(X_test)       
 
 # Step 7: Convert the scaled data into PyTorch tensors (which is the format the model uses)
 X_train_tensor = torch.tensor(X_train_scaled, dtype=torch.float32)
 X_test_tensor = torch.tensor(X_test_scaled, dtype=torch.float32)
-y_train_tensor = torch.tensor(y_train, dtype=torch.float32).view(-1, 1)  # Convert target to column vector
-y_test_tensor = torch.tensor(y_test, dtype=torch.float32).view(-1, 1)    # Convert target to column vector
+# Convert targets to column vectors
+y_train_tensor = torch.tensor(y_train, dtype=torch.float32).view(-1, 1) 
+y_test_tensor = torch.tensor(y_test, dtype=torch.float32).view(-1, 1)    
 
 # Step 8: Define the linear regression model (a simple neural network with 1 layer)
 class LinearRegressionModel(nn.Module):
     def __init__(self, input_dim):
         super(LinearRegressionModel, self).__init__()
-        self.linear = nn.Linear(input_dim, 1)  # Define the linear layer
+        # Define the linear layer
+        self.linear = nn.Linear(input_dim, 1)  
 
     def forward(self, x):
-        return self.linear(x)  # Return the model's output
+        # Return the model's output
+        return self.linear(x)  
 
 # Step 9: Instantiate the model (create an object of the LinearRegressionModel class)
-model = LinearRegressionModel(X_train.shape[1])  # input_dim is the number of features in X
+# input_dim is the number of features in X
+model = LinearRegressionModel(X_train.shape[1])  
 
 # Step 10: Define the loss function (how we measure the error) and optimizer (how we adjust the model)
-criterion = nn.MSELoss()  # Mean Squared Error loss function
-optimizer = optim.SGD(model.parameters(), lr=0.01)  # Stochastic Gradient Descent optimizer
+# Mean Squared Error loss function
+criterion = nn.MSELoss()  
+# Stochastic Gradient Descent optimizer
+optimizer = optim.SGD(model.parameters(), lr=0.01)  
 
 # Step 11: Train the model
-num_epochs = 1000  # Number of times we will loop through the training data
+# Number of times we will loop through the training data
+num_epochs = 1000  
 for epoch in range(num_epochs):
     # Forward pass: Compute predicted y by passing X through the model
     y_pred = model(X_train_tensor)
@@ -164,8 +185,10 @@ for epoch in range(num_epochs):
     loss = criterion(y_pred, y_train_tensor)
 
     # Backward pass: Calculate gradients
-    optimizer.zero_grad()  # Clear previous gradients
-    loss.backward()        # Backpropagate the gradients
+    # Clear previous gradients
+    optimizer.zero_grad()  
+    # Backpropagate the gradients
+    loss.backward()        
 
     # Update the model's weights based on the gradients
     optimizer.step()
@@ -176,8 +199,10 @@ for epoch in range(num_epochs):
 
 # Step 12: Evaluate the model on the test set (check how well it generalizes)
 with torch.no_grad():
-    y_pred_test = model(X_test_tensor)  # Get predictions for the test data
-    test_loss = criterion(y_pred_test, y_test_tensor)  # Calculate the loss on the test set
+    # Get predictions for the test data
+    y_pred_test = model(X_test_tensor)  
+    # Calculate the loss on the test set
+    test_loss = criterion(y_pred_test, y_test_tensor)  
     print(f'Test Loss: {test_loss.item():.4f}')
 
 ```  
@@ -203,7 +228,8 @@ import numpy as np  # NumPy helps with numerical operations, like handling array
 
 # Step 13: Make predictions on the training set
 with torch.no_grad():
-    y_pred_train = model(X_train_tensor)  # Get predictions for the training data
+    # Get predictions for the training data
+    y_pred_train = model(X_train_tensor)  
 
 # Step 14: Predict the price for a house with 15 rooms
 # First, scale the input value (15 rooms) using the same scaler
@@ -211,7 +237,8 @@ scaled_15_rooms = scaler.transform([[15]])  # 15 is the number of rooms we want 
 
 # Convert the scaled value to a PyTorch tensor and make the prediction
 scaled_15_rooms_tensor = torch.tensor(scaled_15_rooms, dtype=torch.float32)
-predicted_price = model(scaled_15_rooms_tensor).item()  # Get the price prediction for 15 rooms
+# Get the price prediction for 15 rooms
+predicted_price = model(scaled_15_rooms_tensor).item()  
 
 # Print the predicted price for a house with 15 rooms
 print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
@@ -233,10 +260,12 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67cb89d4-a3a4-8002-b25a-0b7fdd9b3815)**
 
 ```python
-import matplotlib.pyplot as plt  # This helps us create graphs to visualize the data and predictions.
+# This helps us create graphs to visualize the data and predictions.
+import matplotlib.pyplot as plt  
 
 # Step 15: Plot the results
-plt.figure(figsize=(8, 6))  # Set the size of the plot
+# Set the size of the plot
+plt.figure(figsize=(8, 6))  
 
 # Plot the original data (scatter plot of AveRooms vs House Value)
 plt.scatter(df['AveRooms'], df['House Value'], alpha=0.5, label="Data points")
