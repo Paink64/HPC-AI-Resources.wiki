@@ -83,10 +83,6 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 import pandas as pd  
 # This gives us the California Housing dataset to train our model.
 from sklearn.datasets import fetch_california_housing  
-# This helps us split our data into a training set and a testing set.
-from sklearn.model_selection import train_test_split  
-# This helps to adjust the data to make it easier for the model to understand.
-from sklearn.preprocessing import StandardScaler  
 
 # Step 1: Load the California Housing dataset from sklearn
 california_housing = fetch_california_housing()
@@ -128,12 +124,20 @@ y = df['House Value'].values
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67cb889f-c1d8-8002-ba5e-da7e1624e2ed)**
 
 ```python
+#Install packages not included in stack   
+!pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118   
+!pip install --upgrade typing_extensions   
+
 # PyTorch helps us create and train machine learning models.
 import torch  
 # This part is specifically for building neural networks (models like linear regression).
 import torch.nn as nn  
 # This part helps adjust the model during training to make it more accurate.
 import torch.optim as optim  
+# This helps us split our data into a training set and a testing set.
+from sklearn.model_selection import train_test_split  
+# This helps to adjust the data to make it easier for the model to understand.
+from sklearn.preprocessing import StandardScaler  
 
 # Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
@@ -224,8 +228,6 @@ with torch.no_grad():
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67cb898d-1ab0-8002-b90a-3de4877cbdb1)**
 
 ```python
-import numpy as np  # NumPy helps with numerical operations, like handling arrays.
-
 # Step 13: Make predictions on the training set
 with torch.no_grad():
     # Get predictions for the training data
@@ -233,7 +235,7 @@ with torch.no_grad():
 
 # Step 14: Predict the price for a house with 15 rooms
 # First, scale the input value (15 rooms) using the same scaler
-scaled_15_rooms = scaler.transform([[15]])  # 15 is the number of rooms we want to predict for
+scaled_15_rooms = scaler.transform([[15]])   
 
 # Convert the scaled value to a PyTorch tensor and make the prediction
 scaled_15_rooms_tensor = torch.tensor(scaled_15_rooms, dtype=torch.float32)
@@ -260,6 +262,9 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 **[ChatGPT explanation for the code](https://chatgpt.com/share/67cb89d4-a3a4-8002-b25a-0b7fdd9b3815)**
 
 ```python
+# NumPy helps with numerical operations, like handling arrays.
+import numpy as np  
+
 # This helps us create graphs to visualize the data and predictions.
 import matplotlib.pyplot as plt  
 
