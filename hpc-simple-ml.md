@@ -65,7 +65,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 ### 🚀 **Step 1: Access the HPC System**  
 1️⃣ Open your browser and go to **[HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
 2️⃣ Log in.  
-3️⃣ Increase the number of GPUs.  
+3️⃣ Increase the number of GPUs to 2.  
 4️⃣ Select Stack PySpark for the image.  
 5️⃣ Launch a Jupyter Notebook instance.  
 
@@ -308,7 +308,7 @@ plt.show()
 ✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN)   
+🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-dnn)   
 
 🔗 **Additional AI & HPC Resources** 📚  
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
