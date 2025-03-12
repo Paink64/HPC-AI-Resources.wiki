@@ -192,7 +192,7 @@ plt.show()
 ✅ We trained a simple ML model to predict test scores based on age 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** 🧠 Deep Neural Network (DNN)  
+🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
 
 🔗 **Additional AI Resources** 📚  
 - [Google Colab Guide](https://colab.research.google.com/)  
