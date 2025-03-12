@@ -76,7 +76,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb8808-b0a8-8002-b9de-e1ee09744f70)**
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
 
 ```python
 # Pandas helps us work with data in tables (like spreadsheets).
@@ -121,7 +121,7 @@ y = df['House Value'].values
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell. 
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb889f-c1d8-8002-ba5e-da7e1624e2ed)**
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
 
 ```python
 #Install packages not included in stack   
@@ -225,7 +225,7 @@ with torch.no_grad():
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb898d-1ab0-8002-b90a-3de4877cbdb1)**
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
 
 ```python
 # Step 13: Make predictions on the training set
@@ -259,7 +259,7 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67cb89d4-a3a4-8002-b25a-0b7fdd9b3815)**
+**[ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
 
 ```python
 # NumPy helps with numerical operations, like handling arrays.
