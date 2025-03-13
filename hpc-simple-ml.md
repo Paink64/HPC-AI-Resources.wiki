@@ -316,9 +316,10 @@ plt.show()
 🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-dnn)   
 
 🔗 **Additional AI & HPC Resources** 📚  
-- [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  
+- [Python for Beginners](https://www.w3schools.com/python/python_intro.asp)  (use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads)   
 - [Jupyter for Beginners](https://jupyter-notebook.readthedocs.io/en/latest/notebook.html)  
-- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)  
-- [Microsoft Learn - Introduction to high-performance computing (HPC) on Azure](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/)  
+- [Introduction to HPC](https://www.ibm.com/think/topics/hpc)  
+- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/) 
+- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/)  
 
 🎉 You did it! Now you know how HPC makes ML training faster! Keep exploring AI, and see you at the next workshop! 🚀
