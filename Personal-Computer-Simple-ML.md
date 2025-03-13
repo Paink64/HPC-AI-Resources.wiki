@@ -195,9 +195,9 @@ plt.show()
 🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
 
 🔗 **Additional AI Resources** 📚  
-- [Google Colab Guide](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)  
-- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/) 
 - [Python for Beginners](https://www.w3schools.com/python/python_intro.asp) (use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads)
-- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
+- [Google Colab Guide](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)  
+- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)   
+- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/) 
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
