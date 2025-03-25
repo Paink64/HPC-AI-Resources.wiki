@@ -1,6 +1,4 @@
-# 🚀✨ **Workshop 3: 🤖 Simple ML Model!** ✨🚀  
-
----
+# 🚀✨ **PC: 🤖 Simple ML Model!** ✨🚀  
 
 ## 🎯 **Goal**  
 🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python. No prior experience is needed—just curiosity and excitement! 🤖📊  
@@ -61,10 +59,11 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 2️⃣ Click **+ New notebook**.  
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
+### **➕🐍 Add a New Code Cell**         
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)**
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
 ```python
 # Import Pandas for data handling
 import pandas as pd  
@@ -83,15 +82,17 @@ data
 
 3️⃣ **Click Run** (▶) and check the dataset!  
 
+✅ You should now see a table with student ages and scores! The dataset is now ready for exploration. 🎉
+
 ---
 
 ## 🤖 **4. Training a Simple ML Model**  
 
-### 🔧 **Step 3: Train a Simple ML Model using Linear Regression**  
+### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)**
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
 ```python
 # Import ML model
 from sklearn.linear_model import LinearRegression  
@@ -109,17 +110,17 @@ model.fit(X, y)
 
 3️⃣ Click **Run** (▶) to train the ML model!  
 
-📌 **What’s Happening?** The model **learns** the pattern between age and scores!  
+✅ Model trained successfully! Your ML model is now ready to make predictions. 🎉
 
 ---
 
 ## 🔮 **5. Making Predictions with ML**  
 
-### **Step 4: Predict a Student's Score**  
+### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)**
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
 ```python
 # Predict score for age 25 
 predicted_score = model.predict([[25]]) 
@@ -129,17 +130,17 @@ print("Predicted Score for Age 25:", predicted_score[0])
 
 3️⃣ Click **Run** (▶) to see the prediction!  
 
-📌 **Expected Output:** Based on past data, the model will predict a test score for a 25-year-old student.
+✅ You should now see the predicted score for age 25! 🎉
 
 ---
 
 ## 🎨 **6. Visualizing ML Predictions**  
 
-### 📊 **Step 5: Create a Graph of the Model's Predictions**  
+### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-**[ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)**
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
 ```python
 # Import plotting library 
 import matplotlib.pyplot as plt 
@@ -176,7 +177,7 @@ plt.show()
 
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
-📌 Expected Output: A graph displaying data points along with a prediction line illustrating the trend.
+✅ You should now see a graph with actual data points and a prediction line! 🎉
 
 🎯 **Challenge**
 * Go back to the first code cell and make changes to the dataset.
@@ -194,10 +195,12 @@ plt.show()
 
 🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
 
-🔗 **Additional AI Resources** 📚  
-- [Python for Beginners](https://www.w3schools.com/python/python_intro.asp) (use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads)
-- [Google Colab Guide](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)  
-- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)   
-- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/) 
+### 🔗 **Additional AI Resources** 📚   
+
+- [Google Colab Guide](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)        
+⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.
+- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/)   
+- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
