@@ -54,8 +54,8 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ## 🔍 **3. Hands-on: Building a Simple ML Model**  
 
-### 🚀 **Step 1: Open Google Colab**  
-1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
+### 🚀 **Step 1: [Open Google Colab](https://colab.research.google.com/)**  
+1️⃣ Open your browser and go to **Google Colab**.  
 2️⃣ Click **+ New notebook**.  
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
