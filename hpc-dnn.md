@@ -55,6 +55,8 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 ---
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
+We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
+
 ## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
 
 Let’s get you authenticated! Here’s how:
@@ -74,7 +76,7 @@ Once logged in:
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
 
-We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
+Once we have access to JupyterHub we can begin loading our dataset!
 
 ## 🖥️ **Step 2**: Launch Your JupyterHub Server
 
