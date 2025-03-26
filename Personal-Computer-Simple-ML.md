@@ -6,34 +6,34 @@
 ---
 
 ## 📌 **What You Will Learn** 🧠💡  
-✅ What a Machine Learning (ML) model is 🏗️  
+✅ What is a **Machine Learning** (ML) model 🏗️  
 ✅ What **Linear Regression** is and how it works 📈  
-✅ How to prepare data for ML 📂  
-✅ How to train a **simple ML model** 🤖  
-✅ How to make predictions with the model 🔮  
-✅ How to visualize ML predictions 🎨📊  
+✅ How to prepare **data** for ML 📂  
+✅ How to **train** a simple ML model 🤖  
+✅ How to make **predictions** with the model 🔮  
+✅ How to **visualize** ML predictions 🎨📊  
 
 ---
 
 ## 🤖 **1. What is a Machine Learning (ML) Model?**  
 
 ### **ML = Computers that Learn!** 💡  
-A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
+A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to predict future data.  
 
 💡 **Where is ML used?**  
 - 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
 - 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
-- 📸 **Face Unlock** → Recognizes your face using AI  
+- 🦱 **Face Unlock** → Recognizes your face using AI  
 
 💡 **Think:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
 ## 📈 **2. What is Linear Regression?**  
-Linear Regression helps us **find patterns** in data and **make predictions** by drawing a straight line through the data points. 📊  
+Linear Regression helps us **find patterns** in data and **make predictions**. 📊  
 
 🔍 **Example:** Imagine tracking students’ ages and their test scores:  
-- A **20-year-old** scores **75 points**  
+- A **20-year-old** scores **76 points**  
 - A **22-year-old** scores **78 points**  
 - A **24-year-old** scores **80 points**  
 
@@ -46,13 +46,13 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 📌 **Super Simple Math (No Formulas!):**  
 - If each extra year **adds** about **2 points** to the score…  
-- Then a **25-year-old** might score **82 points** (based on the pattern).  
+- Then a **26-year-old** might score **82 points** (based on the pattern).  
 
 💡 **That’s Linear Regression!** 🎉  
 
 ---
 
-## 🔍 **3. Hands-on: Building a Simple ML Model**  
+## 🔍 **3. Preparing Dataset for ML Model**  
 
 ### 🚀 **Step 1: [Open Google Colab](https://colab.research.google.com/)**  
 1️⃣ Open your browser and go to **Google Colab**.  
@@ -73,7 +73,7 @@ data = pd.DataFrame({
     # Input: Age of students
     'Age': [18, 20, 22, 24, 26, 28, 30],
     # Output: Test scores
-    'Score': [70, 75, 78, 80, 85, 87, 90]  
+    'Score': [70, 76, 78, 80, 85, 87, 90]  
 })
 
 # Display the dataset
@@ -190,10 +190,10 @@ plt.show()
 
 ✅ Machine Learning helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
-✅ We trained a simple ML model to predict test scores based on age 🏆  
+✅ We trained a simple ML model to predict test scores based on age, based on our dataset 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
+🚀 Next Workshop: [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
 
 ### 🔗 **Additional AI Resources** 📚   
 
@@ -203,7 +203,7 @@ plt.show()
 - [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/)   
 - [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
 
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
+🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
 
 ---
 
