@@ -55,6 +55,10 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 ---
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
+## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
+
+Let’s get you authenticated! Here’s how:
+
 1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.<br>
 2️⃣ Click CI Logon to log in using your school account.<br>
 3️⃣ Select GPU & Image.<br>
@@ -71,21 +75,6 @@ Once logged in:
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
 
 We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
-
-## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
-
-Let’s get you authenticated! Here’s how:
-
-1️⃣ Go to the CI Logon Portal
-
-- Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
-- Click Sign in with CILogon
-
-2️⃣ Select Your Identity Provider & Log In
-
-- Choose "California State University, San Bernardino" 🎓 from the dropdown.
-- Check "Remember this selection" to save time next login. ✅
-- Click Log On to proceed. 🚀
 
 ## 🖥️ **Step 2**: Launch Your JupyterHub Server
 
