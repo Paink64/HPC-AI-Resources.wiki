@@ -6,7 +6,7 @@
 ---
 
 ## 📌 **What You Will Learn** 🧠💡  
-✅ What is a **Machine Learning** (ML) model 🏗️  
+✅ What is a **ML** model 🏗️  
 ✅ What **Linear Regression** is and how it works 📈  
 ✅ How to prepare **data** for ML 📂  
 ✅ How to **train** a simple ML model 🤖  
@@ -15,10 +15,10 @@
 
 ---
 
-## 🤖 **1. What is a Machine Learning (ML) Model?**  
+## 🤖 **1. What is a ML Model?**  
 
 ### **ML = Computers that Learn!** 💡  
-A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to predict future data.  
+A **ML model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to predict future data.  
 
 💡 **Where is ML used?**  
 - 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
@@ -183,9 +183,9 @@ plt.show()
 
 ## 🎯 **7. Wrap-Up & Next Steps**
 
-🎉 Great job! You just built, trained, and tested your first Machine Learning model! Here’s what we covered:
+🎉 Great job! You just built, trained, and tested your first ML model! Here’s what we covered:
 
-✅ Machine Learning helps computers learn from data 🤖📊  
+✅ ML helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
 ✅ We trained a simple ML model to predict test scores based on age, based on our dataset 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
