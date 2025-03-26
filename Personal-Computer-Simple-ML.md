@@ -38,11 +38,8 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 - A **24-year-old** scores **80 points**  
 
 📌 **Pattern:** As **age increases, scores increase**.  
-📌 **Linear Regression** finds the best rule (line) to predict new scores.  
 
-### 🎨 **Visual Example:**  
-- 🔵 **Blue Dots** = Real student scores from past data  
-- 📍📍📍 **Red Line** = The best prediction rule  
+📌 **Linear Regression** finds the best rule (line) to predict new scores.  
 
 📌 **Super Simple Math (No Formulas!):**  
 - If each extra year **adds** about **2 points** to the score…  
