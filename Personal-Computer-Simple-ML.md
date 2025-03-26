@@ -41,7 +41,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 📌 **Linear Regression** finds the best rule (line) to predict new scores.  
 
 ### 🎨 **Visual Example:**  
-- 🔵 **Dots** = Real student scores from past data  
+- 🔵 **Blue Dots** = Real student scores from past data  
 - 📍📍📍 **Red Line** = The best prediction rule  
 
 📌 **Super Simple Math (No Formulas!):**  
@@ -201,6 +201,18 @@ plt.show()
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp)        
 ⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.
 - [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/)   
-- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
+- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
+
+---
+
+### 📝 Workshop Feedback Survey 
+
+Thanks for completing this workshop!🎆
+
+We'd love to hear what you think so we can make future workshops even better. 💡
+
+📌 **[Survey link]**
+
+---
