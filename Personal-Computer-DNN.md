@@ -145,7 +145,7 @@ By using forward and backward propagation, AI **learns and improves over time**,
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31825-6e04-8008-bd64-75c3614926f8)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f769-9cc4-8008-94dd-4603ea46574b)
 
 ```python
 # Import pandas for handling data
@@ -178,9 +178,15 @@ print("Dataset loaded successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3185a-d698-8008-ad06-d48fb046f808)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f7fa-a7a4-8008-8a1c-9b7574327198)
 
 ```python
+# Import function to split data into training and test sets
+from sklearn.model_selection import train_test_split
+
+# Import OneHotEncoder to convert labels into numerical form
+from sklearn.preprocessing import OneHotEncoder
+
 # Import PyTorch for building neural networks
 import torch
 
@@ -247,15 +253,9 @@ print("DNN model created successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31928-a3e8-8008-a0ed-02e32823c457)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f85f-d1fc-8008-9c78-8b7bba0d3787)
 
 ```python
-# Import function to split data into training and test sets
-from sklearn.model_selection import train_test_split
-
-# Import OneHotEncoder to convert labels into numerical form
-from sklearn.preprocessing import OneHotEncoder
-
 # Define loss function and optimizer
 criterion = nn.CrossEntropyLoss()
 # Optimizer to adjust weights to minimize loss
@@ -291,7 +291,7 @@ for epoch in range(epochs):
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3193c-0b38-8008-8e2b-5bc090bfdbbe)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f8a0-8ce8-8008-9655-b67415a10ee2)
 
 ```python
 # Import Matplotlib for plotting graphs
@@ -325,7 +325,7 @@ The following graph shows the **loss (error) reduction** during training. The lo
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d319be-3320-8008-ab28-a49a95ea35f6)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f914-ea3c-8008-a0d2-464ef8e20ece)
 
 ```python
 # Evaluate the model
@@ -356,7 +356,7 @@ print(f"Test Accuracy: {test_accuracy:.2f}% 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d319d4-ece8-8008-bd15-9a344375cd8a)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f98b-28d8-8002-8cd5-4291967bcf42)
 
 ```python
 # Import NumPy for numerical computations
