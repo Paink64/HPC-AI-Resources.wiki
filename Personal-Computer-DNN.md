@@ -46,30 +46,30 @@ Each neuron processes inputs, applies an activation function, and passes the out
   - Indicated inside the blue, green, and purple neurons as z, f.
   - Each neuron applies an activation function (e.g., ReLU, Sigmoid) to determine whether the signal should pass through.
 
-- **Weights & Biases**(⚖️)
+- **Weights & Biases** ⚖️
   - Weights are represented by the solid black arrows connecting neurons.
   - Bias terms are represented by the gray circles, which are adjusted during training to improve model accuracy.
 
-- **Forward Propagation** (➡️)
+- **Forward Propagation** ➡️
   - Represented by the red arrow at the top.
   - The process of passing inputs (x1, x2) through the network to generate Predictions (y').
   - Information flows from left to right in the network.
 
-- **Loss Function** (❌)
+- **Loss Function** ❌
   - Represented by the blue oval labeled "Loss Function".
   - It calculates the difference between the Predictions (y') and True Values (y) to measure model accuracy.
   - Examples include Mean Squared Error (MSE) and Cross-Entropy Loss.
 
-- **Optimizer** (🔄)
+- **Optimizer** 🔄
   - Represented by the red oval labeled "Optimizer".
   - It updates Weights using techniques like Stochastic Gradient Descent (SGD) or Adam to minimize the Loss Function.
 
-- **Backpropagation** (🔙)
+- **Backpropagation** 🔙
   - Represented by the red arrow at the bottom.
   - It is the process of adjusting weights and biases by moving backward from the Loss Function to the Optimizer.
   - Ensures that the model learns by reducing prediction errors iteratively.
 
-- **Epochs & Batch Size** (🔁)
+- **Epochs & Batch Size** 🔁
   - The blue circular arrows indicate the iterative training process.
   - Epochs: The number of times the entire dataset is processed.
   - Batch Size: The amount of data used in one training step before updating weights.
@@ -117,12 +117,13 @@ Backward propagation adjusts the network to reduce mistakes.
 
 ### 🚀 Step 4: Why This Matters
 
-Neural networks power many AI applications, including:
+Neural networks power many AI applications which are used in everyday life to make intelligent predictions
 
-✅ **Self-driving cars** (object detection)  
-✅ **Facial recognition** (unlocking phones)  
-✅ **Medical diagnosis** (detecting diseases)  
-✅ **Chatbots & AI assistants** (Siri, ChatGPT)  
+- 👩🏻‍⚕️ **Healthcare** → Predicts diseases from medical images  
+- 🚗 **Self-Driving Cars** → Identifies pedestrians, traffic signs, and lanes  
+- 📈 **Finance** → Predicts stock market trends and detects fraudulent transactions  
+- 📺 **Entertainment** → Recommends movies and music based on your preferences  
+- 📱 **Language Processing** → Powers virtual assistants like Siri or Google Assistant  
 
 By using forward and backward propagation, AI **learns and improves over time**, just like humans learning from experience.
 
@@ -130,9 +131,9 @@ By using forward and backward propagation, AI **learns and improves over time**,
 
 ## 🔍 2. Hands-on: Exploring a Real Dataset
 
-### Open Google Colab
+### Open **[Google Colab](https://colab.research.google.com/)**
 
-1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.<br>
+1️⃣ Open your browser and go to Google Colab.<br>
 2️⃣ Click **+ New notebook**.<br>
 
 ---
@@ -291,24 +292,25 @@ print(f"Predicted class: {predicted_class} 🎯")
 ✅ Prediction complete! You should now see the predicted class for the new sample. 🎯🎉
 
 ---
-## 🎉 9. Wrap-Up & Next Steps
+## 🎯 9. Wrap-Up & Next Steps
 
-🎯 Congratulations! You’ve just built and trained your first Deep Neural Network! 🚀<br>
+🎉 Congratulations! You’ve just built and trained your first Deep Neural Network! 🚀<be>
+
 ✅ Loaded and prepared the dataset 📂<br>
 ✅ Built a deep learning model 🏗️<br>
 ✅ Trained the model 🔄<br>
 ✅ Evaluated its accuracy 📊<br>
 ✅ Made predictions 🎯<br>
 
-📌 **Next Workshop**: [💬 Introduction to LLMs](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-intro-llms)
+📌 Next Workshop: [💬 Introduction to LLMs](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-intro-llms)
 
 ### 🔗 **Additional AI Resources** 📚   
 
 - [Google Colab Guide](https://colab.research.google.com/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp)<br>
 ⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
-- [Google TensorFlow Documentation](https://www.tensorflow.org/)
-- [Train and Evaluate Models by Microsoft](https://learn.microsoft.com/en-us/training/modules/train-evaluate-deep-learn-models/)
+- [Google Machine Learning Crash Course - Neural Networks](https://developers.google.com/machine-learning/crash-course/neural-networks)   
+- [IBM Deep Learning](https://www.ibm.com/think/topics/deep-learning)
 
 🚀 **Keep learning and see you at the next workshop!** 🎉
 
