@@ -7,7 +7,7 @@
 ---
 ## 📌 What You Will Learn 🧠💡
 
-✅ What datasets are and why they matter 📂<br>
+✅ What **datasets** are and why they matter 📂<br>
 ✅ How to **prepare and process** real-world data 🔍<br>
 ✅ How to **build** a Deep Neural Network 🏗️<br>
 ✅ How to **train and evaluate** the DNN 🔄<br>
@@ -302,10 +302,22 @@ print(f"Predicted class: {predicted_class} 🎯")
 
 ### 🔗 **Additional AI Resources** 📚   
 
-- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
+- [Google Colab Guide](https://colab.research.google.com/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp)<br>
 ⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
 - [Google TensorFlow Documentation](https://www.tensorflow.org/)
 - [Train and Evaluate Models by Microsoft](https://learn.microsoft.com/en-us/training/modules/train-evaluate-deep-learn-models/)
 
-🚀 Keep learning and see you at the next workshop! 🎉
+🚀 **Keep learning and see you at the next workshop!** 🎉
+
+---
+
+### 📝 Workshop Feedback Survey 
+
+Thanks for completing this workshop!🎆
+
+We'd love to hear what you think so we can make future workshops even better. 💡
+
+📌 **[Survey link]**
+
+---
