@@ -49,7 +49,7 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 
 ---
 
-## 🔍 **3. Preparing Dataset for ML Model**  
+## 🔍 **3. Hands-on: Preparing Dataset for ML Model**  
 
 ### 🚀 **Step 1: [Open Google Colab](https://colab.research.google.com/)**  
 1️⃣ Open your browser and go to **Google Colab**.  
