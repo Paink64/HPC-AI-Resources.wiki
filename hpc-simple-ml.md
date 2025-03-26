@@ -6,7 +6,7 @@
 ---
 
 ## 📌 **What You Will Learn** 🧠💡  
-✅ What is a **Machine Learning** (ML) model 🏗️  
+✅ What is a **ML** model 🏗️  
 ✅ Why **HPC** for ML training ⚡  
 ✅ What **Linear Regression** is and how it works 📈  
 ✅ How to import **data** for ML 📥  
@@ -16,9 +16,9 @@
 
 ---
 
-## 🤖 **1. What is a Machine Learning (ML) Model?**  
+## 🤖 **1. What is a ML Model?**  
 ### **ML = Computers that Learn!** 💡  
-A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
+A **ML model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
 💡 **Where is ML used?**  
 - 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
@@ -29,7 +29,7 @@ A **Machine Learning (ML) model** is a program that **learns from data** to make
 
 ---
 
-## ⚡ **2. Why Use HPC for Machine Learning?**  
+## ⚡ **2. Why Use HPC for ML?**  
 High-Performance Computing (HPC) is like a **supercomputer** that can do many calculations **very fast**. ML models need a lot of calculations, and normal computers can take a long time to process them. With HPC, we can:   
 
 ✅ Train ML models **faster** ⏩  
@@ -132,11 +132,11 @@ y = df['House Value'].values
 **🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
 
 ```python
-#Install packages not included in stack   
+#Install packages not included in the stack   
 !pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118   
 !pip install --upgrade typing_extensions   
 
-# PyTorch helps us create and train machine learning models.
+# PyTorch helps us create and train ML models.
 import torch  
 # This part is specifically for building neural networks (models like linear regression).
 import torch.nn as nn  
@@ -150,7 +150,7 @@ from sklearn.preprocessing import StandardScaler
 # Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-# Step 6: Standardize (normalize) the data so that all features have a mean of 0 and a standard deviation of 1
+# Step 6: Standardize the data so that all features have a mean of 0 and a standard deviation of 1
 # Create a scaler object
 scaler = StandardScaler()  
 # Fit and transform training data
@@ -318,9 +318,9 @@ plt.show()
 
 ## 🎯 **8. Wrap-Up & Next Steps**
 
-🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
+🎉 Great job! You just built, trained, and tested your first ML model on an **HPC system**!  
 
-✅ Machine Learning helps computers learn from data 🤖📊  
+✅ ML helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
 ✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
