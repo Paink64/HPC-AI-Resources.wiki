@@ -1,206 +1,351 @@
-# 🚀✨ **PC: 🤖 Simple ML Model!** ✨🚀  
+# 🚀✨ **HPC: 🤖 Simple ML Model!** ✨🚀  
 
 ## 🎯 **Goal**  
-🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python. No prior experience is needed—just curiosity and excitement! 🤖📊  
+🎉 Welcome, future AI builder! In this hands-on workshop, you'll learn how to **build, train, and use a simple Machine Learning (ML) model** using Python on an **HPC (High-Performance Computing) system**. No prior experience is needed—just curiosity and excitement! 🤖📊  
 
 ---
 
 ## 📌 **What You Will Learn** 🧠💡  
-✅ What a Machine Learning (ML) model is 🏗️  
+✅ What is a **Machine Learning** (ML) model 🏗️  
+✅ Why **HPC** for ML training ⚡  
 ✅ What **Linear Regression** is and how it works 📈  
-✅ How to prepare data for ML 📂  
-✅ How to train a **simple ML model** 🤖  
-✅ How to make predictions with the model 🔮  
-✅ How to visualize ML predictions 🎨📊  
+✅ How to import **data** for ML 📥  
+✅ How to **train** a simple ML model using HPC 🤖  
+✅ How to make **predictions** with the model 🔮  
+✅ How to **visualize** ML predictions 🎨📊  
 
 ---
 
 ## 🤖 **1. What is a Machine Learning (ML) Model?**  
-
 ### **ML = Computers that Learn!** 💡  
 A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
 💡 **Where is ML used?**  
 - 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
 - 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
-- 📸 **Face Unlock** → Recognizes your face using AI  
+- 🦱 **Face Unlock** → Recognizes your face using AI  
 
-💡 **Think:** Can you think of other places you see ML in action? 🤔  
+💡 **Quick Thought:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
-## 📈 **2. What is Linear Regression?**  
+## ⚡ **2. Why Use HPC for Machine Learning?**  
+High-Performance Computing (HPC) is like a **supercomputer** that can do many calculations **very fast**. ML models need a lot of calculations, and normal computers can take a long time to process them. With HPC, we can:   
+
+✅ Train ML models **faster** ⏩  
+✅ Work with **bigger datasets** 📊  
+✅ Run **complex AI programs** 🤖  
+
+### 💡 **Think of HPC Like a Super-Powered Kitchen**  
+Imagine making **100 pizzas** by yourself. It would take **forever**! 🍕😫  
+Now imagine you have **100 chefs** working together—that's **HPC**! They divide the work, cook faster, and get the job done efficiently. 🔥👨‍🍳  
+
+In the same way, HPC **splits big ML tasks** across many powerful computers, making them run **much faster**! 🚀  
+
+---
+
+## 📈 **3. What is Linear Regression?**  
 Linear Regression helps us **find patterns** in data and **make predictions** by drawing a straight line through the data points. 📊  
 
-🔍 **Example:** Imagine tracking students’ ages and their test scores:  
-- A **20-year-old** scores **75 points**  
-- A **22-year-old** scores **78 points**  
-- A **24-year-old** scores **80 points**  
+🔍 **Example:** Imagine tracking house features and their prices:  
+- A house with **3 rooms** costs **$200,000**  
+- A house with **4 rooms** costs **$250,000**  
+- A house with **5 rooms** costs **$300,000**  
 
-📌 **Pattern:** As **age increases, scores increase**.  
-📌 **Linear Regression** finds the best rule (line) to predict new scores.  
+📌 **Pattern:** More rooms generally mean higher prices.  
 
-### 🎨 **Visual Example:**  
-- 🔵 **Dots** = Real student scores from past data  
-- 📍📍📍 **Red Line** = The best prediction rule  
-
-📌 **Super Simple Math (No Formulas!):**  
-- If each extra year **adds** about **2 points** to the score…  
-- Then a **25-year-old** might score **82 points** (based on the pattern).  
+📌 **Linear Regression** finds the best rule (line) to predict new prices.  
 
 💡 **That’s Linear Regression!** 🎉  
 
 ---
 
-## 🔍 **3. Hands-on: Building a Simple ML Model**  
+## 🔍 **4. Hands-on: Preparing a Dataset for ML Model on a HPC**  
 
-### 🚀 **Step 1: Open Google Colab**  
-1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
-2️⃣ Click **+ New notebook**.  
+### 🚀 **Step 1: Access the HPC System**  
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.    
+2️⃣ Log in.  
+3️⃣ Increase the number of GPUs to 2.  
+4️⃣ Select Stack PySpark for the image.  
+5️⃣ Launch a Jupyter Notebook instance.  
+
+🔹 **Why use Jupyter Notebook on HPC?**  
+- It lets us run Python code **easily**.  
+- It helps us **organize** our work.  
+- It connects directly to the **HPC system** to run models faster.  
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
-### **➕🐍 Add a New Code Cell**         
-1️⃣ Click **+ Code** in the top left to add a new code cell.  
-2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
+### **➕🐍 Add a New Code Cell**        
+
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+2️⃣ Copy and paste the following code:   
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+
 ```python
-# Import Pandas for data handling
+# Pandas helps us work with data in tables (like spreadsheets).
 import pandas as pd  
+# This gives us the California Housing dataset to train our model.
+from sklearn.datasets import fetch_california_housing  
 
-# Create a small dataset
-data = pd.DataFrame({
-    # Input: Age of students
-    'Age': [18, 20, 22, 24, 26, 28, 30],
-    # Output: Test scores
-    'Score': [70, 75, 78, 80, 85, 87, 90]  
-})
+# Step 1: Load the California Housing dataset from sklearn
+california_housing = fetch_california_housing()
 
-# Display the dataset
-data
-```
+# We get the features (X) and target (y) values from the dataset
+# Features (such as AveRooms, AveOccup, etc.)
+X = california_housing.data  
+# Target variable (house values)
+y = california_housing.target  
 
-3️⃣ **Click Run** (▶) and check the dataset!  
+# Step 2: Convert the features and target to a pandas DataFrame for easier handling
+df = pd.DataFrame(X, columns=california_housing.feature_names)
 
-✅ You should now see a table with student ages and scores! The dataset is now ready for exploration. 🎉
+# Add the target values (house prices) to the DataFrame
+df['House Value'] = y
 
+# Step 3: Display the first few rows of the cleaned data to check our work
+print(df.head())
+
+# Step 4: Choose 'AveRooms' as the feature (X) and 'House Value' as the target (y)
+# Use AveRooms to predict house prices
+X = df[['AveRooms']].values  
+# House prices we want to predict
+y = df['House Value'].values  
+
+```  
+
+3️⃣ **Click Run (▶) and check the output!**
+
+✅ California Housing dataset loaded successfully! You should now see a preview of the cleaned data. 🏡📊🎉
+ 
 ---
 
-## 🤖 **4. Training a Simple ML Model**  
+## 🤖 **5. Training a Simple ML Model on HPC**  
 
-### **➕🐍 Add a New Code Cell**  
-1️⃣ Click **+ Code** in the top left to add a new code cell.  
-2️⃣ Copy and paste the following code into the new code cell.  
+###  **Train a Simple ML Model using Linear Regression**  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
+### **➕🐍 Add a New Code Cell**    
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+2️⃣ Copy and paste the following code:  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+
 ```python
-# Import ML model
-from sklearn.linear_model import LinearRegression  
+#Install packages not included in stack   
+!pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118   
+!pip install --upgrade typing_extensions   
 
-# Feature (Input: Age) converted to array
-X = data[['Age']].values  
-# Target (Output: Score) converted to array
-y = data['Score'].values  
+# PyTorch helps us create and train machine learning models.
+import torch  
+# This part is specifically for building neural networks (models like linear regression).
+import torch.nn as nn  
+# This part helps adjust the model during training to make it more accurate.
+import torch.optim as optim  
+# This helps us split our data into a training set and a testing set.
+from sklearn.model_selection import train_test_split  
+# This helps to adjust the data to make it easier for the model to understand.
+from sklearn.preprocessing import StandardScaler  
 
-# Create the model
-model = LinearRegression()  
-# Train the model
-model.fit(X, y)  
-```
+# Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
+# Step 6: Standardize (normalize) the data so that all features have a mean of 0 and a standard deviation of 1
+# Create a scaler object
+scaler = StandardScaler()  
+# Fit and transform training data
+X_train_scaled = scaler.fit_transform(X_train)  
+# Use the same transformation for test data
+X_test_scaled = scaler.transform(X_test)       
+
+# Step 7: Convert the scaled data into PyTorch tensors (which is the format the model uses)
+X_train_tensor = torch.tensor(X_train_scaled, dtype=torch.float32)
+X_test_tensor = torch.tensor(X_test_scaled, dtype=torch.float32)
+# Convert targets to column vectors
+y_train_tensor = torch.tensor(y_train, dtype=torch.float32).view(-1, 1) 
+y_test_tensor = torch.tensor(y_test, dtype=torch.float32).view(-1, 1)    
+
+# Step 8: Define the linear regression model (a simple neural network with 1 layer)
+class LinearRegressionModel(nn.Module):
+    def __init__(self, input_dim):
+        super(LinearRegressionModel, self).__init__()
+        # Define the linear layer
+        self.linear = nn.Linear(input_dim, 1)  
+
+    def forward(self, x):
+        # Return the model's output
+        return self.linear(x)  
+
+# Step 9: Instantiate the model (create an object of the LinearRegressionModel class)
+# input_dim is the number of features in X
+model = LinearRegressionModel(X_train.shape[1])  
+
+# Step 10: Define the loss function (how we measure the error) and optimizer (how we adjust the model)
+# Mean Squared Error loss function
+criterion = nn.MSELoss()  
+# Stochastic Gradient Descent optimizer
+optimizer = optim.SGD(model.parameters(), lr=0.01)  
+
+# Step 11: Train the model
+# Number of times we will loop through the training data
+num_epochs = 1000  
+for epoch in range(num_epochs):
+    # Forward pass: Compute predicted y by passing X through the model
+    y_pred = model(X_train_tensor)
+
+    # Calculate the loss (how far off our predictions are)
+    loss = criterion(y_pred, y_train_tensor)
+
+    # Backward pass: Calculate gradients
+    # Clear previous gradients
+    optimizer.zero_grad()  
+    # Backpropagate the gradients
+    loss.backward()        
+
+    # Update the model's weights based on the gradients
+    optimizer.step()
+
+    # Print loss every 100 epochs to see the progress
+    if (epoch+1) % 100 == 0:
+        print(f'Epoch [{epoch+1}/{num_epochs}], Loss: {loss.item():.4f}')
+
+# Step 12: Evaluate the model on the test set (check how well it generalizes)
+with torch.no_grad():
+    # Get predictions for the test data
+    y_pred_test = model(X_test_tensor)  
+    # Calculate the loss on the test set
+    test_loss = criterion(y_pred_test, y_test_tensor)  
+    print(f'Test Loss: {test_loss.item():.4f}')
+
+```  
 3️⃣ Click **Run** (▶) to train the ML model!  
 
-✅ Model trained successfully! Your ML model is now ready to make predictions. 🎉
+✅ Model training complete! You should now see the loss decreasing over epochs and the final test loss displayed. 🔥📉🎉
+
+🔹 Why Use HPC Here?
+
+- Training a model on a regular laptop could take hours! 🕒
+- On HPC, it can take minutes! ⚡
 
 ---
 
-## 🔮 **5. Making Predictions with ML**  
+## 🔮 **6. Making Predictions with HPC**  
 
-### **➕🐍 Add a New Code Cell**  
-1️⃣ Click **+ Code** in the top left to add a new code cell.  
-2️⃣ Copy and paste the following code into the new code cell.  
+### **➕🐍 Add a New Code Cell**    
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+
 ```python
-# Predict score for age 25 
-predicted_score = model.predict([[25]]) 
-# Print prediction
-print("Predicted Score for Age 25:", predicted_score[0])
-```
+# Step 13: Make predictions on the training set
+with torch.no_grad():
+    # Get predictions for the training data
+    y_pred_train = model(X_train_tensor)  
 
+# Step 14: Predict the price for a house with 15 rooms
+# First, scale the input value (15 rooms) using the same scaler
+scaled_15_rooms = scaler.transform([[15]])   
+
+# Convert the scaled value to a PyTorch tensor and make the prediction
+scaled_15_rooms_tensor = torch.tensor(scaled_15_rooms, dtype=torch.float32)
+# Get the price prediction for 15 rooms
+predicted_price = model(scaled_15_rooms_tensor).item()  
+
+# Print the predicted price for a house with 15 rooms
+print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
+
+```  
 3️⃣ Click **Run** (▶) to see the prediction!  
 
-✅ You should now see the predicted score for age 25! 🎉
+✅ Prediction complete! You should now see the estimated house price for a home with 15 rooms. 🏡💰🎉
+
+🎯 **Quick Challenge**
+* Change the number of rooms for the prediction and see the results change!
 
 ---
 
-## 🎨 **6. Visualizing ML Predictions**  
+## 🎨 **7. Visualizing ML Predictions**  
+### **➕🐍 Add a New Code Cell**   
+ 
+1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+2️⃣ Copy and paste the following code:  
 
-### **➕🐍 Add a New Code Cell**  
-1️⃣ Click **+ Code** in the top left to add a new code cell.  
-2️⃣ Copy and paste the following code into the new code cell.  
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
 ```python
-# Import plotting library 
-import matplotlib.pyplot as plt 
-# Import numpy for calculations 
-import numpy as np 
+# NumPy helps with numerical operations, like handling arrays.
+import numpy as np  
 
-# Generate a smooth range of age values from 18 to 30 (100 points in between)
-age_range = np.linspace(18, 30, 100).reshape(-1, 1)  # Reshape to match model input format
+# This helps us create graphs to visualize the data and predictions.
+import matplotlib.pyplot as plt  
 
-# Predict scores for these age values using the trained model
-predicted_scores = model.predict(age_range)   
+# Step 15: Plot the results
+# Set the size of the plot
+plt.figure(figsize=(8, 6))  
 
-# Create a scatter plot of the actual data (blue dots)
-plt.scatter(data['Age'], data['Score'], color='blue', label='Actual Data')
+# Plot the original data (scatter plot of AveRooms vs House Value)
+plt.scatter(df['AveRooms'], df['House Value'], alpha=0.5, label="Data points")
 
-# Draw the prediction line (red) showing how the model predicts scores
-plt.plot(age_range, predicted_scores, color='red', label='Prediction Line')
+# Step 16: Plot the regression line
+# Sort the 'AveRooms' values so we can plot the regression line in a smooth manner
+sorted_ave_rooms = np.sort(df['AveRooms'])
 
-# Label the x-axis as "Age"
-plt.xlabel('Age')
+# Scale the sorted AveRooms values (so they match the model's input format)
+scaled_ave_rooms = scaler.transform(sorted_ave_rooms.reshape(-1, 1))
 
-# Label the y-axis as "Score"
-plt.ylabel('Score')
+# Get the predicted house values for the sorted, scaled 'AveRooms'
+predicted_house_value = model(torch.tensor(scaled_ave_rooms, dtype=torch.float32)).detach().numpy()
 
-# Set a title for the graph
-plt.title('ML Model: Predicting Scores Based on Age')
+# Plot the regression line (predicted values)
+plt.plot(sorted_ave_rooms, predicted_house_value, color='red', label='Regression Line', linewidth=2)
 
-# Add a legend to explain the blue dots and red line
-plt.legend()
+# Step 17: Add labels and title to the plot
+plt.title('AveRooms vs House Value with Linear Regression Line')
+plt.xlabel('Average Rooms')
+plt.ylabel('House Value (100,000)')
+plt.legend()  # Show the legend
 
-# Display the graph
+# Step 18: Display the plot
 plt.show()
-```
 
+```  
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
-✅ You should now see a graph with actual data points and a prediction line! 🎉
+✅ Visualization complete! You should now see a scatter plot with a regression line showing the relationship between average rooms and house value. 📊🎨🎉
 
-🎯 **Challenge**
-* Go back to the first code cell and make changes to the dataset.
-* **Rerun all the cells** (▶) and observe how the results evolve!
 ---
 
-## 🎯 **7. Wrap-Up & Next Steps**
+## 🎯 **8. Wrap-Up & Next Steps**
 
-🎉 Great job! You just built, trained, and tested your first Machine Learning model! Here’s what we covered:
+🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
 
 ✅ Machine Learning helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
-✅ We trained a simple ML model to predict test scores based on age 🏆  
+✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
+🚀 Next Workshop: [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-dnn)   
 
-### 🔗 **Additional AI Resources** 📚   
+### 🔗 Additional AI & HPC Resources 📚  
 
-- [Google Colab Guide](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)        
-⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.
+- [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)<br>
+⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
 - [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/)   
-- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
+- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
+- [ACCESS CI](https://access-ci.org/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
 
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
+🎉 **You did it! Now you know how HPC makes ML training faster! Keep exploring AI, and see you at the next workshop!** 🚀
+
+---
+
+### 📝 Workshop Feedback Survey 
+
+Thanks for completing this workshop!🎆
+
+We'd love to hear what you think so we can make future workshops even better. 💡
+
+📌 **[Survey link]**
+
+---
