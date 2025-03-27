@@ -60,7 +60,8 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+
 ```python
 # Import Pandas for data handling
 import pandas as pd  
@@ -77,6 +78,8 @@ data = pd.DataFrame({
 data
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
+
 3️⃣ **Click Run** (▶) and check the dataset!  
 
 ✅ You should now see a table with student ages and scores! The dataset is now ready for exploration. 🎉
@@ -89,7 +92,8 @@ data
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+
 ```python
 # Import ML model
 from sklearn.linear_model import LinearRegression  
@@ -105,6 +109,8 @@ model = LinearRegression()
 model.fit(X, y)  
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
+
 3️⃣ Click **Run** (▶) to train the ML model!  
 
 ✅ Model trained successfully! Your ML model is now ready to make predictions. 🎉
@@ -117,13 +123,16 @@ model.fit(X, y)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+
 ```python
 # Predict score for age 25 
 predicted_score = model.predict([[25]]) 
 # Print prediction
 print("Predicted Score for Age 25:", predicted_score[0])
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
 
 3️⃣ Click **Run** (▶) to see the prediction!  
 
@@ -137,7 +146,8 @@ print("Predicted Score for Age 25:", predicted_score[0])
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+
 ```python
 # Import plotting library 
 import matplotlib.pyplot as plt 
@@ -171,6 +181,8 @@ plt.legend()
 # Display the graph
 plt.show()
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
 
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
