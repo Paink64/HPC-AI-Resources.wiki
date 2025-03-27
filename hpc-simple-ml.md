@@ -81,7 +81,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
 
 ```python
 # Pandas helps us work with data in tables (like spreadsheets).
@@ -115,6 +115,8 @@ y = df['House Value'].values
 
 ```  
 
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ California Housing dataset loaded successfully! You should now see a preview of the cleaned data. 🏡📊🎉
@@ -129,7 +131,7 @@ y = df['House Value'].values
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
 
 ```python
 #Install packages not included in the stack   
@@ -218,6 +220,9 @@ with torch.no_grad():
     print(f'Test Loss: {test_loss.item():.4f}')
 
 ```  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+
 3️⃣ Click **Run** (▶) to train the ML model!  
 
 ✅ Model training complete! You should now see the loss decreasing over epochs and the final test loss displayed. 🔥📉🎉
@@ -235,7 +240,7 @@ with torch.no_grad():
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
 
 ```python
 # Step 13: Make predictions on the training set
@@ -256,6 +261,9 @@ predicted_price = model(scaled_15_rooms_tensor).item()
 print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
 
 ```  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+
 3️⃣ Click **Run** (▶) to see the prediction!  
 
 ✅ Prediction complete! You should now see the estimated house price for a home with 15 rooms. 🏡💰🎉
@@ -271,7 +279,7 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
 
 ```python
 # NumPy helps with numerical operations, like handling arrays.
@@ -310,6 +318,9 @@ plt.legend()  # Show the legend
 plt.show()
 
 ```  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
+
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
 ✅ Visualization complete! You should now see a scatter plot with a regression line showing the relationship between average rooms and house value. 📊🎨🎉
