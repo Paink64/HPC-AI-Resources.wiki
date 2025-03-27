@@ -145,7 +145,7 @@ By using forward and backward propagation, AI **learns and improves over time**,
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e3f769-9cc4-8008-94dd-4603ea46574b)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e564-414c-8009-92ef-f6d0fb8654a6)
 
 ```python
 # Import pandas for handling data
@@ -180,7 +180,7 @@ print("Dataset loaded successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e3f7fa-a7a4-8008-8a1c-9b7574327198)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e5a7-5494-8009-bb51-e15966b6daf7)
 
 ```python
 # Import function to split data into training and test sets
@@ -257,7 +257,7 @@ print("DNN model created successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e3f85f-d1fc-8008-9c78-8b7bba0d3787)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e5e0-69d0-8009-9da2-be714bce798d)
 
 ```python
 # Define loss function and optimizer
@@ -297,7 +297,7 @@ for epoch in range(epochs):
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e3f8a0-8ce8-8008-9655-b67415a10ee2)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e5f2-fcb8-8009-9e97-ac23d87cfecd)
 
 ```python
 # Import Matplotlib for plotting graphs
@@ -334,7 +334,7 @@ The following graph shows the **loss (error) reduction** during training. The lo
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e3f914-ea3c-8008-a0d2-464ef8e20ece)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e60b-61c0-8009-9003-b29f4ab83d28)
 
 ```python
 # Evaluate the model
@@ -367,7 +367,7 @@ print(f"Test Accuracy: {test_accuracy:.2f}% 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e3f98b-28d8-8002-8cd5-4291967bcf42)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e61f-19f0-8009-83be-9ecd108bef3a)
 
 ```python
 # Import NumPy for numerical computations
