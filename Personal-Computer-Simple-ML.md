@@ -60,7 +60,7 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7)
 
 ```python
 # Import Pandas for data handling
@@ -92,7 +92,7 @@ data
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7)
 
 ```python
 # Import ML model
@@ -123,7 +123,7 @@ model.fit(X, y)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4daba-c5b8-8009-a355-4478887494c5)
 
 ```python
 # Predict score for age 25 
@@ -146,7 +146,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db0d-0190-8009-94c9-3c84d6a9dd55)
 
 ```python
 # Import plotting library 
