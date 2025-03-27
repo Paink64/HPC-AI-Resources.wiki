@@ -92,7 +92,7 @@ data
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e488d4-cfd4-8009-a217-ef421b80a8e7)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db6e-6360-8009-8c45-75eedbdd9786)
 
 ```python
 # Import ML model
