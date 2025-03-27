@@ -115,8 +115,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
 
 ```python
 import torch  # Import PyTorch library
@@ -172,6 +171,8 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Dataset Loaded Successfully! You should now see the number of training images available in the Places365 dataset. 🏞️📊🎉
@@ -187,7 +188,7 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
 
 ```python
 import torch.nn as nn  # Import neural network module from PyTorch
@@ -228,6 +229,8 @@ print("Model created!")
 
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Model created successfully! Your deep CNN is now ready for training. 🧠📊🎉
@@ -242,7 +245,7 @@ print("Model created!")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-[ChatGpt Code Conversation](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
 
 ```python
 # Initialize counters for correct predictions and total samples
@@ -266,6 +269,7 @@ accuracy = 100 * correct / total
 print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -282,7 +286,7 @@ print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
 
 ```python
 import numpy as np  # Import NumPy for numerical operations
@@ -300,6 +304,9 @@ predicted_class = torch.argmax(prediction, dim=1).item()
 print(f"Predicted Class: {predicted_class} 🎯")
 
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+
 
 3️⃣ **Click Run (▶) and check the output!** 
 
