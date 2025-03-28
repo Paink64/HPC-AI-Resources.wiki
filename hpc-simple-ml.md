@@ -221,7 +221,7 @@ with torch.no_grad():
 
 ```  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e6fdb9-7ebc-8009-afe6-1bb68ccb6913)**
 
 3️⃣ Click **Run** (▶) to train the ML model!  
 
