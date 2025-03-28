@@ -171,7 +171,7 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e6ff6d-444c-8009-9b89-fc857a8c9175)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -229,7 +229,7 @@ print("Model created!")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e70195-8e74-8009-a0ed-a0a2a45d024a)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -269,7 +269,7 @@ accuracy = 100 * correct / total
 print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e701bc-d190-8009-bc0a-009f608566a5)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -305,7 +305,7 @@ print(f"Predicted Class: {predicted_class} 🎯")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e701e2-a2c0-8009-b8df-48fabb92d6b7)
 
 
 3️⃣ **Click Run (▶) and check the output!** 
