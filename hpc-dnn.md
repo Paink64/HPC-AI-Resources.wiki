@@ -70,7 +70,7 @@ Once logged in:
 - Choose **2 GPU cores**.
 - In the **Image selection**, pick **Stack PyTorch 2**.
 
-4️⃣ After logging in, Welcome to JupyterLab.
+4️⃣ After logging in, Welcome to JupyterLab
 
 ---
 
