@@ -37,10 +37,10 @@ High-Performance Computing (HPC) is like a **supercomputer** that can do many ca
 ✅ Run **complex AI programs** 🤖  
 
 ### 💡 **Think of HPC Like a Super-Powered Kitchen**  
-Imagine making **100 pizzas** by yourself. It would take **forever**! 🍕😫  
+- Imagine making **100 pizzas** by yourself. It would take **forever**! 🍕😫  
 Now imagine you have **100 chefs** working together—that's **HPC**! They divide the work, cook faster, and get the job done efficiently. 🔥👨‍🍳  
 
-In the same way, HPC **splits big ML tasks** across many powerful computers, making them run **much faster**! 🚀  
+- In the same way, HPC **splits big ML tasks** across many powerful computers, making them run **much faster**! 🚀  
 
 ---
 
@@ -54,7 +54,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 📌 **Pattern:** More rooms generally mean higher prices.  
 
-📌 **Linear Regression** finds the best rule (line) to predict new prices.  
+📌 **Linear Regression** finds the best line to predict new prices.  
 
 💡 **That’s Linear Regression!** 🎉  
 
@@ -64,7 +64,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ### 🚀 **Step 1: Access the HPC System**  
 1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.    
-2️⃣ Log in.  
+2️⃣ Click CI Logon to log in using your school account.
 3️⃣ Increase the number of GPUs to 2.  
 4️⃣ Select Stack PySpark for the image.  
 5️⃣ Launch a Jupyter Notebook instance.  
