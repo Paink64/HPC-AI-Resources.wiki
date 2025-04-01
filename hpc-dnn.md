@@ -84,7 +84,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 1️⃣ Check Out the Launcher Page
 
-- You’ll see several options like:
+- You’ll see several options such as:
 - Notebook: Start a Jupyter Notebook (e.g., Python 3 🐍).
 - Console: Open a Python console for quick commands 📟.
 - Other: Access Terminal, Text File, Markdown File, or Help 📚.
@@ -101,7 +101,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ❓ **Why Use 2 GPU Cores and RTX A5000?**
 
-We are working with **huge datasets** that require powerful GPUs for efficient computation. 
+- We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
 ## 📂 Step 3: Load the Places365 Dataset
 
