@@ -115,7 +115,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5fc0-ff70-8002-b5ee-04d1b45f45a3)
 
 ```python
 import torch  # Import PyTorch library
@@ -188,7 +188,7 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb6139-6fcc-8009-abd9-0dbf86fa6dd1)
 
 ```python
 import torch.nn as nn  # Import neural network module from PyTorch
@@ -245,7 +245,7 @@ print("Model created!")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb6313-c670-8009-9ee8-73e2b7244e3d)
 
 ```python
 # Initialize counters for correct predictions and total samples
