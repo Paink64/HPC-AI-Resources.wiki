@@ -39,7 +39,7 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 
 📌 **Pattern:** As **age increases, scores increase**.  
 
-📌 **Linear Regression** finds the best rule (line) to predict new scores.  
+📌 **Linear Regression** finds the best line to predict new scores.  
 
 📌 **Super Simple Math (No Formulas!):**  
 - If each extra year **adds** about **2 points** to the score…  
@@ -136,7 +136,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 
 3️⃣ Click **Run** (▶) to see the prediction!  
 
-✅ You should now see the predicted score for age 25! 🎉
+✅ You should now see the predicted score for the age 25! 🎉
 
 ---
 
