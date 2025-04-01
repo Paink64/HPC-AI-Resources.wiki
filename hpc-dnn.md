@@ -286,7 +286,7 @@ print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb6415-ac88-8009-b44c-7d95542aa442)
 
 ```python
 import numpy as np  # Import NumPy for numerical operations
